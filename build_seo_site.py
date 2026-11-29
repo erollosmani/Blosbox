@@ -320,6 +320,122 @@ def update_language_dropdown(html_content, current_lang, filename):
     html_content = re.sub(pattern, rf'\1{new_menu_inner}\3', html_content, flags=re.DOTALL)
     return html_content
 
+def inject_breadcrumb_jsonld(html_content, lang, lang_dict, filename):
+    import json
+    import html as html_mod
+
+    # Remove any previously injected BreadcrumbList block for idempotency
+    html_content = re.sub(
+        r'\n?[ \t]*<!-- Schema\.org BreadcrumbList Structured Data -->\s*<script[^>]*id="schema-breadcrumb"[^>]*>.*?</script>',
+        '',
+        html_content,
+        flags=re.DOTALL
+    )
+
+    # Breadcrumb trails apply to all subpages (2+ levels: Home > Section > Page)
+    if filename == 'index.html':
+        return html_content
+
+    base_url = "https://www.blosbox.com"
+    prefix = f"{base_url}" if lang == 'en' else f"{base_url}/{lang}"
+    home_url = f"{base_url}/" if lang == 'en' else f"{base_url}/{lang}/"
+
+    def clean_txt(val, fallback):
+        raw = lang_dict.get(val, fallback)
+        raw = re.sub(r'<[^>]+>', '', raw)
+        raw = html_mod.unescape(raw).strip()
+        return raw
+
+    def clean_article_title(meta_key, fallback):
+        raw = lang_dict.get(meta_key, fallback)
+        raw = html_mod.unescape(re.sub(r'<[^>]+>', '', raw)).strip()
+        return raw.split('|')[0].strip()
+
+    home_label = clean_txt('nav_home', 'Home')
+    trail = [(home_label, home_url)]
+
+    industry_pages = {
+        'jewellery.html': ('nav_jewellery', 'Jewellery'),
+        'watches.html': ('nav_watches', 'Watches'),
+        'leather.html': ('nav_leather', 'Leather Goods'),
+        'chocolates.html': ('nav_chocolates', 'Chocolates'),
+        'gifts.html': ('nav_gifts', 'Corporate Gifts'),
+        'cosmetics.html': ('nav_cosmetics', 'Cosmetics & Fragrance'),
+        'other.html': ('nav_other', 'Other Luxury Markets'),
+    }
+
+    custom_subpages = {
+        'bespoke.html': ('nav_bespoke', 'Bespoke Design & Prototyping'),
+        'printing.html': ('nav_printing', 'Printing, Foil, Embossing'),
+        'customization.html': ('nav_customization', 'Size & Material Customization'),
+    }
+
+    insight_articles = {
+        'custom-luxury-wine-accessories-neck-box-case-study.html': (
+            'meta_title_custom_luxury_wine_accessories_neck_box_case_study',
+            'Custom Neck-Style Wine Accessories Rigid Box'
+        ),
+        'custom-oversized-luxury-award-boxes-case-study.html': (
+            'meta_title_custom_oversized_luxury_award_boxes_case_study',
+            'Custom Oversized Luxury Award Boxes'
+        ),
+        'custom-proposal-diamond-ring-box.html': (
+            'meta_title_custom_proposal_diamond_ring_box',
+            'Custom Proposal Diamond Ring Box'
+        ),
+    }
+
+    if filename == 'about.html':
+        trail.append((clean_txt('nav_about', 'About Us'), f"{prefix}/about.html"))
+    elif filename == 'products.html':
+        trail.append((clean_txt('nav_products', 'Products / Industries'), f"{prefix}/products.html"))
+    elif filename in industry_pages:
+        k, fb = industry_pages[filename]
+        trail.append((clean_txt('nav_products', 'Products / Industries'), f"{prefix}/products.html"))
+        trail.append((clean_txt(k, fb), f"{prefix}/{filename}"))
+    elif filename == 'jewellery-calculator.html':
+        trail.append((clean_txt('nav_products', 'Products / Industries'), f"{prefix}/products.html"))
+        trail.append((clean_txt('nav_jewellery', 'Jewellery'), f"{prefix}/jewellery.html"))
+        trail.append((clean_txt('jewellery_calc_btn_line1', 'Price Calculator'), f"{prefix}/jewellery-calculator.html"))
+    elif filename == 'custom.html':
+        trail.append((clean_txt('nav_custom', 'Custom Solutions'), f"{prefix}/custom.html"))
+    elif filename in custom_subpages:
+        k, fb = custom_subpages[filename]
+        trail.append((clean_txt('nav_custom', 'Custom Solutions'), f"{prefix}/custom.html"))
+        trail.append((clean_txt(k, fb), f"{prefix}/{filename}"))
+    elif filename == 'insights.html':
+        trail.append((clean_txt('nav_insights', 'Insights'), f"{prefix}/insights.html"))
+    elif filename in insight_articles:
+        mk, fb = insight_articles[filename]
+        trail.append((clean_txt('nav_insights', 'Insights'), f"{prefix}/insights.html"))
+        trail.append((clean_article_title(mk, fb), f"{prefix}/{filename}"))
+    else:
+        page_key = get_page_key(filename)
+        trail.append((clean_article_title(f'meta_title_{page_key}', filename.replace('.html', '').title()), f"{prefix}/{filename}"))
+
+    breadcrumb_obj = {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {
+                "@type": "ListItem",
+                "position": idx,
+                "name": name,
+                "item": url
+            }
+            for idx, (name, url) in enumerate(trail, start=1)
+        ]
+    }
+
+    block_str = (
+        '\n    <!-- Schema.org BreadcrumbList Structured Data -->\n'
+        '    <script type="application/ld+json" id="schema-breadcrumb">\n'
+        + json.dumps(breadcrumb_obj, ensure_ascii=False, indent=4)
+        + '\n    </script>\n'
+    )
+
+    return html_content.replace('</head>', f'{block_str}</head>', 1)
+
 def generate_redirect_stubs(root_dir):
     redirect_map = [
         ('luxe.html', 'customization.html', 'Size & Material Customization'),
@@ -412,6 +528,7 @@ def main():
         
         updated_content = update_hreflang_and_canonical(content, 'en', filename)
         updated_content = update_language_dropdown(updated_content, 'en', filename)
+        updated_content = inject_breadcrumb_jsonld(updated_content, 'en', translations['en'], filename)
         with open(src_path, 'w', encoding='utf-8') as f:
             f.write(updated_content)
     print(f"Updated root HTML files ({len(html_files)} pages) with clean hreflang tags and language dropdowns")
@@ -432,6 +549,7 @@ def main():
             rendered_html = add_asset_prefix(rendered_html)
             rendered_html = update_hreflang_and_canonical(rendered_html, lang, filename)
             rendered_html = update_language_dropdown(rendered_html, lang, filename)
+            rendered_html = inject_breadcrumb_jsonld(rendered_html, lang, translations[lang], filename)
             
             dest_path = os.path.join(lang_dir, filename)
             with open(dest_path, 'w', encoding='utf-8') as f:
