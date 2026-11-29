@@ -53,12 +53,12 @@
     <link rel="stylesheet" href="../styles.css?v=56">
     <style>
         .hero.custom-hub-hero {
-            padding: 2rem 4% 2.2rem 4% !important;
-            overflow-y: auto !important;
+            padding: 2.6rem 4% 3rem 4% !important;
+            height: auto !important;
+            min-height: calc(100vh - 10.5vh - 8vh - 12px) !important;
+            overflow-y: visible !important;
             text-align: center;
-            display: flex !important;
-            align-items: center;
-            justify-content: center;
+            display: block !important;
         }
         .custom-hub-container {
             max-width: 1320px;
@@ -182,6 +182,106 @@
             padding-left: 4px;
         }
 
+        /* B2B Procurement & Engineering FAQ Accordion */
+        .b2b-faq-section {
+            margin-top: 1.2rem;
+            padding-top: 2.2rem;
+            border-top: 1px solid rgba(164, 140, 119, 0.35);
+            text-align: left;
+        }
+        .b2b-faq-header {
+            text-align: center;
+            max-width: 860px;
+            margin: 0 auto 1.6rem auto;
+        }
+        .b2b-faq-badge {
+            display: inline-block;
+            font-size: 0.72rem;
+            font-weight: 700;
+            letter-spacing: 1.6px;
+            text-transform: uppercase;
+            color: #7c624b;
+            margin-bottom: 0.35rem;
+        }
+        .b2b-faq-header h2 {
+            font-family: var(--font-heading);
+            font-size: 1.85rem;
+            line-height: 1.24;
+            color: var(--dark-top);
+            margin-bottom: 0.5rem;
+        }
+        .b2b-faq-header p {
+            font-size: 0.98rem;
+            line-height: 1.55;
+            color: #4A443D;
+        }
+        .b2b-faq-list {
+            max-width: 1020px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+        }
+        .b2b-faq-item {
+            background: #FAF6F0;
+            border: 1px solid rgba(164, 140, 119, 0.32);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 14px rgba(48, 44, 39, 0.04);
+            transition: border-color 0.25s ease, box-shadow 0.25s ease;
+        }
+        .b2b-faq-item[open] {
+            border-color: var(--brown-accent);
+            box-shadow: 0 8px 22px rgba(48, 44, 39, 0.09);
+        }
+        .b2b-faq-item summary {
+            list-style: none;
+            cursor: pointer;
+            padding: 1.05rem 1.35rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+            font-family: var(--font-heading);
+            font-size: 1.08rem;
+            font-weight: 600;
+            color: var(--dark-top);
+            line-height: 1.35;
+            user-select: none;
+        }
+        .b2b-faq-item summary::-webkit-details-marker {
+            display: none;
+        }
+        .b2b-faq-icon {
+            flex-shrink: 0;
+            width: 26px;
+            height: 26px;
+            border-radius: 50%;
+            background: rgba(164, 140, 119, 0.18);
+            color: #5c4632;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-family: var(--font-body);
+            font-size: 1.1rem;
+            font-weight: 700;
+            line-height: 1;
+            transition: transform 0.25s ease, background 0.25s ease, color 0.25s ease;
+        }
+        .b2b-faq-item[open] .b2b-faq-icon {
+            transform: rotate(45deg);
+            background: var(--dark-top);
+            color: var(--cream-main);
+        }
+        .b2b-faq-answer {
+            padding: 0 1.35rem 1.15rem 1.35rem;
+            font-size: 0.95rem;
+            line-height: 1.62;
+            color: #3d3731;
+            border-top: 1px solid rgba(164, 140, 119, 0.18);
+            padding-top: 0.85rem;
+        }
+
         @media (max-width: 1024px) {
             .hero.custom-hub-hero {
                 display: block !important;
@@ -269,6 +369,53 @@
                 ]
             },
             "inLanguage": "fr"
+        },
+        {
+            "@type": "FAQPage",
+            "@id": "https://www.blosbox.com/fr/custom.html#faq",
+            "inLanguage": "fr",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "Quelle est votre quantité minimale de commande (MOQ) et comment fonctionne l'expédition sur palette Europe ?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Tous les coffrets rigides Blosbox sont fabriqués sur commande à partir de 100 pièces par modèle (aucune vente au détail à l'unité). Les commandes standards et volumineuses voyagent sur palettes Europe par camion — les transporteurs facturant un forfait par emplacement palette, nous recommandons 300 à 500+ unités (ou le regroupement de plusieurs formats) pour rentabiliser une palette Europe. Pour les petites quantités où le transport par camion n'est pas avantageux, nous recommandons l'expédition express par fret aérien."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Comment choisir entre un carton rigide de 1,2 mm, 1,5 mm, 2,0 mm, 2,5 mm et 3,0 mm ?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Nous travaillons cinq épaisseurs standards de carton gris haute densité : 1,2 mm, 1,5 mm, 2,0 mm, 2,5 mm et 3,0 mm. Les cartons 1,2 mm et 1,5 mm sont idéaux pour les écrins à bijoux, bagues, boîtes de chocolats, petits accessoires de mode et emballages pour petits appareils électroniques. Les cartons rainurés en V de 2,0 mm et 2,5 mm offrent des arêtes vives à 90° pour les boîtes de montres, coffrets parfums à gorge, portefeuilles et coffrets exclusifs pour cravates en soie. Les épaisseurs 2,5 mm et 3,0 mm sont conçues pour les coffrets vins & spiritueux, kits VIP, coffrets trophées grand format ainsi que les boîtes exclusives pour robes de mariée et costumes sur mesure."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Pouvons-nous valider un prototype complet ou recevoir gratuitement des échantillons de matériaux ?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Oui — après accord sur le prix unitaire, nous proposons deux solutions : (1) Prototype Complet de Pré-Série : Notre atelier fabrique un coffret à vos dimensions exactes avec papier d'habillage, dorure à chaud et calage découpé. Lors de la commande en série, le coût des outillages (formes de découpe et clichés) est déduit du total de la commande (seul le coût de fabrication unitaire du prototype reste acquis). (2) Échantillons de Matériaux Gratuits : Pour éviter les frais de prototypage, nous pouvons vous envoyer gratuitement des nuanciers de nos papiers et matières de finition — vous ne réglez que l'affranchissement aérien léger au tarif d'un simple courrier."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Quels types de calages intérieurs sur mesure fabriquez-vous ?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Nous concevons des mousses EVA découpées au contour, mousses haute densité contrecollées de tissu lisse ou de velours, coussins horlogers, collerettes carton et croisillons alimentaires pour chocolats — garantissant un maintien parfait sans aucun jeu."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Où sont fabriqués les coffrets Blosbox et dans quels pays livrez-vous ?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "L'ingénierie CAO, le rainurage en V, la dorure à chaud Heidelberg et l'assemblage automatisé sont entièrement réalisés dans notre usine à Skopje, en Macédoine du Nord. Notre emplacement nearshore en Europe assure des livraisons rapides vers la France, la Suisse, la Belgique, l'Allemagne, l'Italie, la Suède et toute l'Europe — vous permettant d'éviter les longs délais maritimes depuis l'Asie tout en bénéficiant de tarifs directs d'usine tout aussi compétitifs, voire plus avantageux."
+                    }
+                }
+            ]
         }
     ]
 }
@@ -375,6 +522,36 @@
                     </div>
                 </article>
             </div>
+            <!-- B2B Manufacturing & Procurement FAQ -->
+            <section class="b2b-faq-section" id="faq">
+                <div class="b2b-faq-header">
+                    <span class="b2b-faq-badge" data-i18n="custom_faq_badge">FAQ PRODUCTION B2B & INGÉNIERIE</span>
+                    <h2 data-i18n="custom_faq_title">Questions Fréquentes sur la Fabrication de Boîtes Rigides sur Mesure</h2>
+                    <p data-i18n="custom_faq_sub">Informations clés sur les quantités minimales (MOQ), épaisseurs de carton, prototypes, calages mousse et livraisons en Europe.</p>
+                </div>
+                <div class="b2b-faq-list">
+                    <details class="b2b-faq-item" open>
+                        <summary><span data-i18n="custom_faq_q1">Quelle est votre quantité minimale de commande (MOQ) et comment fonctionne l'expédition sur palette Europe ?</span><span class="b2b-faq-icon">+</span></summary>
+                        <div class="b2b-faq-answer" data-i18n="custom_faq_a1">Tous les coffrets rigides Blosbox sont fabriqués sur commande à partir de 100 pièces par modèle (aucune vente au détail à l'unité). Les commandes standards et volumineuses voyagent sur palettes Europe par camion — les transporteurs facturant un forfait par emplacement palette, nous recommandons 300 à 500+ unités (ou le regroupement de plusieurs formats) pour rentabiliser une palette Europe. Pour les petites quantités où le transport par camion n'est pas avantageux, nous recommandons l'expédition express par fret aérien.</div>
+                    </details>
+                    <details class="b2b-faq-item">
+                        <summary><span data-i18n="custom_faq_q2">Comment choisir entre un carton rigide de 1,2 mm, 1,5 mm, 2,0 mm, 2,5 mm et 3,0 mm ?</span><span class="b2b-faq-icon">+</span></summary>
+                        <div class="b2b-faq-answer" data-i18n="custom_faq_a2">Nous travaillons cinq épaisseurs standards de carton gris haute densité : 1,2 mm, 1,5 mm, 2,0 mm, 2,5 mm et 3,0 mm. Les cartons 1,2 mm et 1,5 mm sont idéaux pour les écrins à bijoux, bagues, boîtes de chocolats, petits accessoires de mode et emballages pour petits appareils électroniques. Les cartons rainurés en V de 2,0 mm et 2,5 mm offrent des arêtes vives à 90° pour les boîtes de montres, coffrets parfums à gorge, portefeuilles et coffrets exclusifs pour cravates en soie. Les épaisseurs 2,5 mm et 3,0 mm sont conçues pour les coffrets vins &amp; spiritueux, kits VIP, coffrets trophées grand format ainsi que les boîtes exclusives pour robes de mariée et costumes sur mesure.</div>
+                    </details>
+                    <details class="b2b-faq-item">
+                        <summary><span data-i18n="custom_faq_q3">Pouvons-nous valider un prototype complet ou recevoir gratuitement des échantillons de matériaux ?</span><span class="b2b-faq-icon">+</span></summary>
+                        <div class="b2b-faq-answer" data-i18n="custom_faq_a3">Oui — après accord sur le prix unitaire, nous proposons deux solutions : (1) Prototype Complet de Pré-Série : Notre atelier fabrique un coffret à vos dimensions exactes avec papier d'habillage, dorure à chaud et calage découpé. Lors de la commande en série, le coût des outillages (formes de découpe et clichés) est déduit du total de la commande (seul le coût de fabrication unitaire du prototype reste acquis). (2) Échantillons de Matériaux Gratuits : Pour éviter les frais de prototypage, nous pouvons vous envoyer gratuitement des nuanciers de nos papiers et matières de finition — vous ne réglez que l'affranchissement aérien léger au tarif d'un simple courrier.</div>
+                    </details>
+                    <details class="b2b-faq-item">
+                        <summary><span data-i18n="custom_faq_q4">Quels types de calages intérieurs sur mesure fabriquez-vous ?</span><span class="b2b-faq-icon">+</span></summary>
+                        <div class="b2b-faq-answer" data-i18n="custom_faq_a4">Nous concevons des mousses EVA découpées au contour, mousses haute densité contrecollées de tissu lisse ou de velours, coussins horlogers, collerettes carton et croisillons alimentaires pour chocolats — garantissant un maintien parfait sans aucun jeu.</div>
+                    </details>
+                    <details class="b2b-faq-item">
+                        <summary><span data-i18n="custom_faq_q5">Où sont fabriqués les coffrets Blosbox et dans quels pays livrez-vous ?</span><span class="b2b-faq-icon">+</span></summary>
+                        <div class="b2b-faq-answer" data-i18n="custom_faq_a5">L'ingénierie CAO, le rainurage en V, la dorure à chaud Heidelberg et l'assemblage automatisé sont entièrement réalisés dans notre usine à Skopje, en Macédoine du Nord. Notre emplacement nearshore en Europe assure des livraisons rapides vers la France, la Suisse, la Belgique, l'Allemagne, l'Italie, la Suède et toute l'Europe — vous permettant d'éviter les longs délais maritimes depuis l'Asie tout en bénéficiant de tarifs directs d'usine tout aussi compétitifs, voire plus avantageux.</div>
+                    </details>
+                </div>
+            </section>
         </div>
     </section>
 
@@ -408,7 +585,7 @@
         </div>
     </footer>
 
-    <script src="../translations.js?v=56"></script>
+    <script src="../translations.js?v=57"></script>
     <script src="../i18n.js?v=42"></script>
     <script src="../script.js?v=55"></script>
 

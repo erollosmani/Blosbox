@@ -53,12 +53,12 @@
     <link rel="stylesheet" href="../styles.css?v=56">
     <style>
         .hero.custom-hub-hero {
-            padding: 2rem 4% 2.2rem 4% !important;
-            overflow-y: auto !important;
+            padding: 2.6rem 4% 3rem 4% !important;
+            height: auto !important;
+            min-height: calc(100vh - 10.5vh - 8vh - 12px) !important;
+            overflow-y: visible !important;
             text-align: center;
-            display: flex !important;
-            align-items: center;
-            justify-content: center;
+            display: block !important;
         }
         .custom-hub-container {
             max-width: 1320px;
@@ -182,6 +182,106 @@
             padding-left: 4px;
         }
 
+        /* B2B Procurement & Engineering FAQ Accordion */
+        .b2b-faq-section {
+            margin-top: 1.2rem;
+            padding-top: 2.2rem;
+            border-top: 1px solid rgba(164, 140, 119, 0.35);
+            text-align: left;
+        }
+        .b2b-faq-header {
+            text-align: center;
+            max-width: 860px;
+            margin: 0 auto 1.6rem auto;
+        }
+        .b2b-faq-badge {
+            display: inline-block;
+            font-size: 0.72rem;
+            font-weight: 700;
+            letter-spacing: 1.6px;
+            text-transform: uppercase;
+            color: #7c624b;
+            margin-bottom: 0.35rem;
+        }
+        .b2b-faq-header h2 {
+            font-family: var(--font-heading);
+            font-size: 1.85rem;
+            line-height: 1.24;
+            color: var(--dark-top);
+            margin-bottom: 0.5rem;
+        }
+        .b2b-faq-header p {
+            font-size: 0.98rem;
+            line-height: 1.55;
+            color: #4A443D;
+        }
+        .b2b-faq-list {
+            max-width: 1020px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+        }
+        .b2b-faq-item {
+            background: #FAF6F0;
+            border: 1px solid rgba(164, 140, 119, 0.32);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 14px rgba(48, 44, 39, 0.04);
+            transition: border-color 0.25s ease, box-shadow 0.25s ease;
+        }
+        .b2b-faq-item[open] {
+            border-color: var(--brown-accent);
+            box-shadow: 0 8px 22px rgba(48, 44, 39, 0.09);
+        }
+        .b2b-faq-item summary {
+            list-style: none;
+            cursor: pointer;
+            padding: 1.05rem 1.35rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+            font-family: var(--font-heading);
+            font-size: 1.08rem;
+            font-weight: 600;
+            color: var(--dark-top);
+            line-height: 1.35;
+            user-select: none;
+        }
+        .b2b-faq-item summary::-webkit-details-marker {
+            display: none;
+        }
+        .b2b-faq-icon {
+            flex-shrink: 0;
+            width: 26px;
+            height: 26px;
+            border-radius: 50%;
+            background: rgba(164, 140, 119, 0.18);
+            color: #5c4632;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-family: var(--font-body);
+            font-size: 1.1rem;
+            font-weight: 700;
+            line-height: 1;
+            transition: transform 0.25s ease, background 0.25s ease, color 0.25s ease;
+        }
+        .b2b-faq-item[open] .b2b-faq-icon {
+            transform: rotate(45deg);
+            background: var(--dark-top);
+            color: var(--cream-main);
+        }
+        .b2b-faq-answer {
+            padding: 0 1.35rem 1.15rem 1.35rem;
+            font-size: 0.95rem;
+            line-height: 1.62;
+            color: #3d3731;
+            border-top: 1px solid rgba(164, 140, 119, 0.18);
+            padding-top: 0.85rem;
+        }
+
         @media (max-width: 1024px) {
             .hero.custom-hub-hero {
                 display: block !important;
@@ -269,6 +369,53 @@
                 ]
             },
             "inLanguage": "sv"
+        },
+        {
+            "@type": "FAQPage",
+            "@id": "https://www.blosbox.com/sv/custom.html#faq",
+            "inLanguage": "sv",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "Vad är minsta orderkvantitet (MOQ) och hur fungerar frakten på EU-pall?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Alla exklusiva förpackningar från Blosbox tillverkas på beställning från 100 stycken per modell (ingen styckförsäljning från lager). Större beställningar skickas tryggt på EU-pall med lastbil — eftersom fraktbolag debiterar en grundavgift per pallplats rekommenderar vi 300–500+ askar (eller att kombinera flera askstorlekar i samma order) för lägsta fraktkostnad per ask. För mindre volymer där lastbilspall inte är ekonomiskt rekommenderar vi snabb express-flygfrakt."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Vilken kartongtjocklek (1,2 mm, 1,5 mm, 2,0 mm, 2,5 mm eller 3,0 mm) ska jag välja?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Vi tillverkar i fem standardtjocklekar av kompakt gråpapp: 1,2 mm, 1,5 mm, 2,0 mm, 2,5 mm och 3,0 mm. 1,2 mm och 1,5 mm passar utmärkt för smyckesaskar, ringaskar, choklad- & pralinaskar, mindre modeaccessoarer samt förpackningar för mindre elektronikprodukter. 2,0 mm och 2,5 mm V-spårad gråpapp ger knivskarpa 90°-hörn för klockboxar, parfymaskar av halstyp, plånboksaskar och exklusiva slips- & kravattförpackningar. 2,5 mm och 3,0 mm kraftig V-spårad kartong används för vin- & spritflaskor, VIP-företagsgåvor, stora prisboxar samt exklusiva askar för bröllopsklänningar och skräddarsydda kostymer."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Kan vi beställa ett fysiskt provexemplar eller få gratis materialprover före produktion?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Ja — när styckpriset är överenskommet erbjuder vi två smidiga alternativ: (1) Komplett Förproduktionsprov: Vår ateljé tillverkar en fysisk ask i dina exakta mått med ytmaterial, varmfoliering och stansat inlägg. Vid lagd serieorder dras verktygskostnaden (stansverktyg och klichéer) av från totalpriset (endast tillverkningskostnaden för själva provasken dras inte av). (2) Gratis Materialprover i Brev: Om du vill undvika provtillverkningskostnader skickar vi gärna gratis prover på våra klädselpapper och ytmaterial — du betalar bara den låga flygfrakten i kuvert, ungefär som ett vanligt brev."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Vilka typer av måttanpassade inlägg och insatser tillverkar ni?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Vi tillverkar konturstansad EVA-foam, högdensitetsskum laminerat med slätt tyg eller mjuk sammet, skräddarsydda klockkuddar, kartongramar samt livsmedelssäkra avdelare för choklad och praliner."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Var tillverkas Blosbox lyxförpackningar och hur levererar ni till Sverige?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "All konstruktion, V-fräsning, Heidelberg-varmfoliering och automatiserad montering sker i vår egen fabrik i Skopje, Nordmakedonien. Vårt europeiska läge ger snabb och pålitlig leverans till Sverige, Norden, Tyskland, Frankrike och övriga Europa — så att ditt varumärke slipper långa sjöfrakter och förseningar från Asien samtidigt som du får minst lika konkurrenskraftiga — eller ännu bättre — priser direkt från fabrik."
+                    }
+                }
+            ]
         }
     ]
 }
@@ -375,6 +522,36 @@
                     </div>
                 </article>
             </div>
+            <!-- B2B Manufacturing & Procurement FAQ -->
+            <section class="b2b-faq-section" id="faq">
+                <div class="b2b-faq-header">
+                    <span class="b2b-faq-badge" data-i18n="custom_faq_badge">VANLIGA FRÅGOR OM B2B-TILLVERKNING</span>
+                    <h2 data-i18n="custom_faq_title">Vanliga Frågor om Exklusiva Förpackningar & Skräddarsydda Lyxförpackningar</h2>
+                    <p data-i18n="custom_faq_sub">Allt du behöver veta om minsta orderkvantitet (MOQ), kartongtjocklek, fysiska prover, skuminredning och EU-pallsfrakt till Sverige.</p>
+                </div>
+                <div class="b2b-faq-list">
+                    <details class="b2b-faq-item" open>
+                        <summary><span data-i18n="custom_faq_q1">Vad är minsta orderkvantitet (MOQ) och hur fungerar frakten på EU-pall?</span><span class="b2b-faq-icon">+</span></summary>
+                        <div class="b2b-faq-answer" data-i18n="custom_faq_a1">Alla exklusiva förpackningar från Blosbox tillverkas på beställning från 100 stycken per modell (ingen styckförsäljning från lager). Större beställningar skickas tryggt på EU-pall med lastbil — eftersom fraktbolag debiterar en grundavgift per pallplats rekommenderar vi 300–500+ askar (eller att kombinera flera askstorlekar i samma order) för lägsta fraktkostnad per ask. För mindre volymer där lastbilspall inte är ekonomiskt rekommenderar vi snabb express-flygfrakt.</div>
+                    </details>
+                    <details class="b2b-faq-item">
+                        <summary><span data-i18n="custom_faq_q2">Vilken kartongtjocklek (1,2 mm, 1,5 mm, 2,0 mm, 2,5 mm eller 3,0 mm) ska jag välja?</span><span class="b2b-faq-icon">+</span></summary>
+                        <div class="b2b-faq-answer" data-i18n="custom_faq_a2">Vi tillverkar i fem standardtjocklekar av kompakt gråpapp: 1,2 mm, 1,5 mm, 2,0 mm, 2,5 mm och 3,0 mm. 1,2 mm och 1,5 mm passar utmärkt för smyckesaskar, ringaskar, choklad- &amp; pralinaskar, mindre modeaccessoarer samt förpackningar för mindre elektronikprodukter. 2,0 mm och 2,5 mm V-spårad gråpapp ger knivskarpa 90°-hörn för klockboxar, parfymaskar av halstyp, plånboksaskar och exklusiva slips- &amp; kravattförpackningar. 2,5 mm och 3,0 mm kraftig V-spårad kartong används för vin- &amp; spritflaskor, VIP-företagsgåvor, stora prisboxar samt exklusiva askar för bröllopsklänningar och skräddarsydda kostymer.</div>
+                    </details>
+                    <details class="b2b-faq-item">
+                        <summary><span data-i18n="custom_faq_q3">Kan vi beställa ett fysiskt provexemplar eller få gratis materialprover före produktion?</span><span class="b2b-faq-icon">+</span></summary>
+                        <div class="b2b-faq-answer" data-i18n="custom_faq_a3">Ja — när styckpriset är överenskommet erbjuder vi två smidiga alternativ: (1) Komplett Förproduktionsprov: Vår ateljé tillverkar en fysisk ask i dina exakta mått med ytmaterial, varmfoliering och stansat inlägg. Vid lagd serieorder dras verktygskostnaden (stansverktyg och klichéer) av från totalpriset (endast tillverkningskostnaden för själva provasken dras inte av). (2) Gratis Materialprover i Brev: Om du vill undvika provtillverkningskostnader skickar vi gärna gratis prover på våra klädselpapper och ytmaterial — du betalar bara den låga flygfrakten i kuvert, ungefär som ett vanligt brev.</div>
+                    </details>
+                    <details class="b2b-faq-item">
+                        <summary><span data-i18n="custom_faq_q4">Vilka typer av måttanpassade inlägg och insatser tillverkar ni?</span><span class="b2b-faq-icon">+</span></summary>
+                        <div class="b2b-faq-answer" data-i18n="custom_faq_a4">Vi tillverkar konturstansad EVA-foam, högdensitetsskum laminerat med slätt tyg eller mjuk sammet, skräddarsydda klockkuddar, kartongramar samt livsmedelssäkra avdelare för choklad och praliner.</div>
+                    </details>
+                    <details class="b2b-faq-item">
+                        <summary><span data-i18n="custom_faq_q5">Var tillverkas Blosbox lyxförpackningar och hur levererar ni till Sverige?</span><span class="b2b-faq-icon">+</span></summary>
+                        <div class="b2b-faq-answer" data-i18n="custom_faq_a5">All konstruktion, V-fräsning, Heidelberg-varmfoliering och automatiserad montering sker i vår egen fabrik i Skopje, Nordmakedonien. Vårt europeiska läge ger snabb och pålitlig leverans till Sverige, Norden, Tyskland, Frankrike och övriga Europa — så att ditt varumärke slipper långa sjöfrakter och förseningar från Asien samtidigt som du får minst lika konkurrenskraftiga — eller ännu bättre — priser direkt från fabrik.</div>
+                    </details>
+                </div>
+            </section>
         </div>
     </section>
 
@@ -408,7 +585,7 @@
         </div>
     </footer>
 
-    <script src="../translations.js?v=56"></script>
+    <script src="../translations.js?v=57"></script>
     <script src="../i18n.js?v=42"></script>
     <script src="../script.js?v=55"></script>
 

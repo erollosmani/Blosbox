@@ -53,12 +53,12 @@
     <link rel="stylesheet" href="../styles.css?v=56">
     <style>
         .hero.custom-hub-hero {
-            padding: 2rem 4% 2.2rem 4% !important;
-            overflow-y: auto !important;
+            padding: 2.6rem 4% 3rem 4% !important;
+            height: auto !important;
+            min-height: calc(100vh - 10.5vh - 8vh - 12px) !important;
+            overflow-y: visible !important;
             text-align: center;
-            display: flex !important;
-            align-items: center;
-            justify-content: center;
+            display: block !important;
         }
         .custom-hub-container {
             max-width: 1320px;
@@ -182,6 +182,106 @@
             padding-left: 4px;
         }
 
+        /* B2B Procurement & Engineering FAQ Accordion */
+        .b2b-faq-section {
+            margin-top: 1.2rem;
+            padding-top: 2.2rem;
+            border-top: 1px solid rgba(164, 140, 119, 0.35);
+            text-align: left;
+        }
+        .b2b-faq-header {
+            text-align: center;
+            max-width: 860px;
+            margin: 0 auto 1.6rem auto;
+        }
+        .b2b-faq-badge {
+            display: inline-block;
+            font-size: 0.72rem;
+            font-weight: 700;
+            letter-spacing: 1.6px;
+            text-transform: uppercase;
+            color: #7c624b;
+            margin-bottom: 0.35rem;
+        }
+        .b2b-faq-header h2 {
+            font-family: var(--font-heading);
+            font-size: 1.85rem;
+            line-height: 1.24;
+            color: var(--dark-top);
+            margin-bottom: 0.5rem;
+        }
+        .b2b-faq-header p {
+            font-size: 0.98rem;
+            line-height: 1.55;
+            color: #4A443D;
+        }
+        .b2b-faq-list {
+            max-width: 1020px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+        }
+        .b2b-faq-item {
+            background: #FAF6F0;
+            border: 1px solid rgba(164, 140, 119, 0.32);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 14px rgba(48, 44, 39, 0.04);
+            transition: border-color 0.25s ease, box-shadow 0.25s ease;
+        }
+        .b2b-faq-item[open] {
+            border-color: var(--brown-accent);
+            box-shadow: 0 8px 22px rgba(48, 44, 39, 0.09);
+        }
+        .b2b-faq-item summary {
+            list-style: none;
+            cursor: pointer;
+            padding: 1.05rem 1.35rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+            font-family: var(--font-heading);
+            font-size: 1.08rem;
+            font-weight: 600;
+            color: var(--dark-top);
+            line-height: 1.35;
+            user-select: none;
+        }
+        .b2b-faq-item summary::-webkit-details-marker {
+            display: none;
+        }
+        .b2b-faq-icon {
+            flex-shrink: 0;
+            width: 26px;
+            height: 26px;
+            border-radius: 50%;
+            background: rgba(164, 140, 119, 0.18);
+            color: #5c4632;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-family: var(--font-body);
+            font-size: 1.1rem;
+            font-weight: 700;
+            line-height: 1;
+            transition: transform 0.25s ease, background 0.25s ease, color 0.25s ease;
+        }
+        .b2b-faq-item[open] .b2b-faq-icon {
+            transform: rotate(45deg);
+            background: var(--dark-top);
+            color: var(--cream-main);
+        }
+        .b2b-faq-answer {
+            padding: 0 1.35rem 1.15rem 1.35rem;
+            font-size: 0.95rem;
+            line-height: 1.62;
+            color: #3d3731;
+            border-top: 1px solid rgba(164, 140, 119, 0.18);
+            padding-top: 0.85rem;
+        }
+
         @media (max-width: 1024px) {
             .hero.custom-hub-hero {
                 display: block !important;
@@ -269,6 +369,53 @@
                 ]
             },
             "inLanguage": "sq"
+        },
+        {
+            "@type": "FAQPage",
+            "@id": "https://www.blosbox.com/sq/custom.html#faq",
+            "inLanguage": "sq",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "Cila është sasia minimale e porosisë (MOQ) dhe si funksionon transporti me europaletë?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Të gjitha kutitë e forta Blosbox prodhohen me porosi duke filluar nga 100 copë për model (nuk shesim kuti me pakicë nga stoku). Porositë standarde dërgohen në europaleta me kamion — rekomandojmë 300–500+ copë (ose kombinimin e disa përmasave në një porosi) për të mbushur europaletën me koston më të ulët për kuti. Për sasi të vogla ku transporti me kamion nuk është ekonomik, rekomandojmë dërgesë të shpejtë ajrore ekspres."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Si të zgjedh midis trashësisë së kartonit 1.2mm, 1.5mm, 2.0mm, 2.5mm dhe 3.0mm?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Ne prodhojmë në pesë trashësi standarde kartoni të fortë: 1.2mm, 1.5mm, 2.0mm, 2.5mm dhe 3.0mm. Trashësitë 1.2mm dhe 1.5mm janë ideale për kuti bizhuterish, unazash, kuti çokollatash, aksesorë të vegjël mode dhe paketime për pajisje të vogla elektronike. Kartoni 2.0mm dhe 2.5mm me kanal V ofron kënde të mprehta 90° për kuti orësh, kuti parfumi me qafë, portofola dhe paketime ekskluzive për kravata. Kartoni i rëndë 2.5mm dhe 3.0mm përdoret për kuti shishesh vere e pijesh, sete VIP, arka çmimesh si dhe kuti ekskluzive për fustane nusërie dhe kostume."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "A mund të miratojmë një mostër kutie ose të marrim falas mostra të materialeve veshëse?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Po — pas dakordimit mbi çmimin ofrojmë dy mundësi: (1) Mostër Fizike e Plotë: Atelier-i ynë prodhon kutinë me përmasat, letrën veshëse, stampimin dhe sfungjerin tuaj. Kur kryhet porosia e prodhimit, çmimi i kallëpeve zbritet nga totali i porosisë (nuk zbritet vetëm kostoja e prodhimit të vetë mostrës). (2) Mostra Falas të Materialeve: Për të shmangur shpenzimet e prodhimit të mostrës, mund t'ju dërgojmë falas mostra të materialeve tona të veshjes — ju paguani vetëm dërgesën ajrore minimale sa kostoja e një zarfi letre."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Çfarë mbushjesh të brendshme me porosi prodhoni?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Ne prodhojmë sfungjer EVA të prerë me kontur, sfungjer kompakt të laminuar me pëlhurë të lëmuar ose kadife, jastëkë për orë, korniza kartoni dhe ndarëse ushqimore për çokollata e pralina."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Ku prodhohen kutitë Blosbox dhe në cilat vende dërgoni?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Projektimi struktural, prerja V-groove, stampimi i nxehtë Heidelberg dhe montimi i automatizuar kryhen në fabrikën tonë në Shkup, Maqedonia e Veriut. Pozicioni ynë në Evropë mundëson dërgesa të shpejta dhe të sigurta në gjithë rajonin dhe BE-në — duke ju lejuar të shmangni vonesat e gjata detare nga Azia ndërsa përfitoni të njëjtat çmime konkurruese — ose edhe më të mira — direkt nga fabrika."
+                    }
+                }
+            ]
         }
     ]
 }
@@ -375,6 +522,36 @@
                     </div>
                 </article>
             </div>
+            <!-- B2B Manufacturing & Procurement FAQ -->
+            <section class="b2b-faq-section" id="faq">
+                <div class="b2b-faq-header">
+                    <span class="b2b-faq-badge" data-i18n="custom_faq_badge">PYETJE TË SHPESHTA PËR PRODHIMIN B2B</span>
+                    <h2 data-i18n="custom_faq_title">Pyetje të Shpeshta mbi Prodhimin e Kutive të Forta Luksoze</h2>
+                    <p data-i18n="custom_faq_sub">Informacione kryesore mbi sasinë minimale (MOQ), trashësinë e kartonit, mostrat fizike, sfungjerin e brendshëm dhe dërgesat në Evropë.</p>
+                </div>
+                <div class="b2b-faq-list">
+                    <details class="b2b-faq-item" open>
+                        <summary><span data-i18n="custom_faq_q1">Cila është sasia minimale e porosisë (MOQ) dhe si funksionon transporti me europaletë?</span><span class="b2b-faq-icon">+</span></summary>
+                        <div class="b2b-faq-answer" data-i18n="custom_faq_a1">Të gjitha kutitë e forta Blosbox prodhohen me porosi duke filluar nga 100 copë për model (nuk shesim kuti me pakicë nga stoku). Porositë standarde dërgohen në europaleta me kamion — rekomandojmë 300–500+ copë (ose kombinimin e disa përmasave në një porosi) për të mbushur europaletën me koston më të ulët për kuti. Për sasi të vogla ku transporti me kamion nuk është ekonomik, rekomandojmë dërgesë të shpejtë ajrore ekspres.</div>
+                    </details>
+                    <details class="b2b-faq-item">
+                        <summary><span data-i18n="custom_faq_q2">Si të zgjedh midis trashësisë së kartonit 1.2mm, 1.5mm, 2.0mm, 2.5mm dhe 3.0mm?</span><span class="b2b-faq-icon">+</span></summary>
+                        <div class="b2b-faq-answer" data-i18n="custom_faq_a2">Ne prodhojmë në pesë trashësi standarde kartoni të fortë: 1.2mm, 1.5mm, 2.0mm, 2.5mm dhe 3.0mm. Trashësitë 1.2mm dhe 1.5mm janë ideale për kuti bizhuterish, unazash, kuti çokollatash, aksesorë të vegjël mode dhe paketime për pajisje të vogla elektronike. Kartoni 2.0mm dhe 2.5mm me kanal V ofron kënde të mprehta 90° për kuti orësh, kuti parfumi me qafë, portofola dhe paketime ekskluzive për kravata. Kartoni i rëndë 2.5mm dhe 3.0mm përdoret për kuti shishesh vere e pijesh, sete VIP, arka çmimesh si dhe kuti ekskluzive për fustane nusërie dhe kostume.</div>
+                    </details>
+                    <details class="b2b-faq-item">
+                        <summary><span data-i18n="custom_faq_q3">A mund të miratojmë një mostër kutie ose të marrim falas mostra të materialeve veshëse?</span><span class="b2b-faq-icon">+</span></summary>
+                        <div class="b2b-faq-answer" data-i18n="custom_faq_a3">Po — pas dakordimit mbi çmimin ofrojmë dy mundësi: (1) Mostër Fizike e Plotë: Atelier-i ynë prodhon kutinë me përmasat, letrën veshëse, stampimin dhe sfungjerin tuaj. Kur kryhet porosia e prodhimit, çmimi i kallëpeve zbritet nga totali i porosisë (nuk zbritet vetëm kostoja e prodhimit të vetë mostrës). (2) Mostra Falas të Materialeve: Për të shmangur shpenzimet e prodhimit të mostrës, mund t'ju dërgojmë falas mostra të materialeve tona të veshjes — ju paguani vetëm dërgesën ajrore minimale sa kostoja e një zarfi letre.</div>
+                    </details>
+                    <details class="b2b-faq-item">
+                        <summary><span data-i18n="custom_faq_q4">Çfarë mbushjesh të brendshme me porosi prodhoni?</span><span class="b2b-faq-icon">+</span></summary>
+                        <div class="b2b-faq-answer" data-i18n="custom_faq_a4">Ne prodhojmë sfungjer EVA të prerë me kontur, sfungjer kompakt të laminuar me pëlhurë të lëmuar ose kadife, jastëkë për orë, korniza kartoni dhe ndarëse ushqimore për çokollata e pralina.</div>
+                    </details>
+                    <details class="b2b-faq-item">
+                        <summary><span data-i18n="custom_faq_q5">Ku prodhohen kutitë Blosbox dhe në cilat vende dërgoni?</span><span class="b2b-faq-icon">+</span></summary>
+                        <div class="b2b-faq-answer" data-i18n="custom_faq_a5">Projektimi struktural, prerja V-groove, stampimi i nxehtë Heidelberg dhe montimi i automatizuar kryhen në fabrikën tonë në Shkup, Maqedonia e Veriut. Pozicioni ynë në Evropë mundëson dërgesa të shpejta dhe të sigurta në gjithë rajonin dhe BE-në — duke ju lejuar të shmangni vonesat e gjata detare nga Azia ndërsa përfitoni të njëjtat çmime konkurruese — ose edhe më të mira — direkt nga fabrika.</div>
+                    </details>
+                </div>
+            </section>
         </div>
     </section>
 
@@ -408,7 +585,7 @@
         </div>
     </footer>
 
-    <script src="../translations.js?v=56"></script>
+    <script src="../translations.js?v=57"></script>
     <script src="../i18n.js?v=42"></script>
     <script src="../script.js?v=55"></script>
 

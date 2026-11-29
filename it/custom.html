@@ -53,12 +53,12 @@
     <link rel="stylesheet" href="../styles.css?v=56">
     <style>
         .hero.custom-hub-hero {
-            padding: 2rem 4% 2.2rem 4% !important;
-            overflow-y: auto !important;
+            padding: 2.6rem 4% 3rem 4% !important;
+            height: auto !important;
+            min-height: calc(100vh - 10.5vh - 8vh - 12px) !important;
+            overflow-y: visible !important;
             text-align: center;
-            display: flex !important;
-            align-items: center;
-            justify-content: center;
+            display: block !important;
         }
         .custom-hub-container {
             max-width: 1320px;
@@ -182,6 +182,106 @@
             padding-left: 4px;
         }
 
+        /* B2B Procurement & Engineering FAQ Accordion */
+        .b2b-faq-section {
+            margin-top: 1.2rem;
+            padding-top: 2.2rem;
+            border-top: 1px solid rgba(164, 140, 119, 0.35);
+            text-align: left;
+        }
+        .b2b-faq-header {
+            text-align: center;
+            max-width: 860px;
+            margin: 0 auto 1.6rem auto;
+        }
+        .b2b-faq-badge {
+            display: inline-block;
+            font-size: 0.72rem;
+            font-weight: 700;
+            letter-spacing: 1.6px;
+            text-transform: uppercase;
+            color: #7c624b;
+            margin-bottom: 0.35rem;
+        }
+        .b2b-faq-header h2 {
+            font-family: var(--font-heading);
+            font-size: 1.85rem;
+            line-height: 1.24;
+            color: var(--dark-top);
+            margin-bottom: 0.5rem;
+        }
+        .b2b-faq-header p {
+            font-size: 0.98rem;
+            line-height: 1.55;
+            color: #4A443D;
+        }
+        .b2b-faq-list {
+            max-width: 1020px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+        }
+        .b2b-faq-item {
+            background: #FAF6F0;
+            border: 1px solid rgba(164, 140, 119, 0.32);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 14px rgba(48, 44, 39, 0.04);
+            transition: border-color 0.25s ease, box-shadow 0.25s ease;
+        }
+        .b2b-faq-item[open] {
+            border-color: var(--brown-accent);
+            box-shadow: 0 8px 22px rgba(48, 44, 39, 0.09);
+        }
+        .b2b-faq-item summary {
+            list-style: none;
+            cursor: pointer;
+            padding: 1.05rem 1.35rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+            font-family: var(--font-heading);
+            font-size: 1.08rem;
+            font-weight: 600;
+            color: var(--dark-top);
+            line-height: 1.35;
+            user-select: none;
+        }
+        .b2b-faq-item summary::-webkit-details-marker {
+            display: none;
+        }
+        .b2b-faq-icon {
+            flex-shrink: 0;
+            width: 26px;
+            height: 26px;
+            border-radius: 50%;
+            background: rgba(164, 140, 119, 0.18);
+            color: #5c4632;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-family: var(--font-body);
+            font-size: 1.1rem;
+            font-weight: 700;
+            line-height: 1;
+            transition: transform 0.25s ease, background 0.25s ease, color 0.25s ease;
+        }
+        .b2b-faq-item[open] .b2b-faq-icon {
+            transform: rotate(45deg);
+            background: var(--dark-top);
+            color: var(--cream-main);
+        }
+        .b2b-faq-answer {
+            padding: 0 1.35rem 1.15rem 1.35rem;
+            font-size: 0.95rem;
+            line-height: 1.62;
+            color: #3d3731;
+            border-top: 1px solid rgba(164, 140, 119, 0.18);
+            padding-top: 0.85rem;
+        }
+
         @media (max-width: 1024px) {
             .hero.custom-hub-hero {
                 display: block !important;
@@ -269,6 +369,53 @@
                 ]
             },
             "inLanguage": "it"
+        },
+        {
+            "@type": "FAQPage",
+            "@id": "https://www.blosbox.com/it/custom.html#faq",
+            "inLanguage": "it",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "Qual è il quantitativo minimo d'ordine (MOQ) e come funziona il trasporto su Europallet?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Tutte le scatole rigide Blosbox sono prodotte su ordinazione a partire da 100 pezzi per modello (nessuna vendita al dettaglio di pezzi singoli). Gli ordini standard e medio-grandi viaggiano su Europallet via camion: poiché i trasportatori applicano una tariffa base per posto bancale, consigliamo 300–500+ pezzi (o la combinazione di più formati nello stesso ordine) per riempire l'Europallet. Per piccoli quantitativi in cui il trasporto su camion non resulta conveniente, consigliamo la spedizione espressa per via aerea."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Come scegliere lo spessore del cartone rigido tra 1,2 mm, 1,5 mm, 2,0 mm, 2,5 mm e 3,0 mm?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Produciamo in cinque spessori standard di cartone rigido ad alta densità: 1,2 mm, 1,5 mm, 2,0 mm, 2,5 mm e 3,0 mm. Gli spessori 1,2 mm e 1,5 mm sono perfetti per astucci gioielli, scatole per cioccolatini, piccoli accessori moda e packaging per piccoli dispositivi elettronici. Gli spessori 2,0 mm e 2,5 mm fresati a V garantiscono angoli vivi a 90° per scatole orologi, profumeria con battuta, scatole per pelletteria e portafogli, ed esclusive scatole per cravatte. Gli spessori 2,5 mm e 3,0 mm sono progettati per bottiglie di vino e distillati, kit VIP, grandi cofanetti premio, scatole esclusive per abiti da sposa e confezioni per abiti sartoriali."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "È possibile approvare un campione completo o ricevere campioni gratuiti dei materiali di rivestimento?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Sì — una volta concordato il prezzo unitario offriamo due opzioni: (1) Campione Fisico Completo: Il nostro atelier realizza la scatola nelle misure esatte con carta di rivestimento, stampa a caldo e interno fustellato. Confermando l'ordine, il costo di fustelle e cliché viene detratto dal totale dell'ordine (resta escluso solo il costo vivo di produzione del campione). (2) Campioni Gratuiti dei Materiali: Se preferite evitare i costi di realizzazione del campione, possiamo inviarvi gratuitamente i campioni delle nostre carte e finiture — pagherete solo la spedizione aerea leggera pari all'invio di una busta postale."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Quali tipologie di interni su misura realizzate?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Produciamo interni in spugna EVA fustellata a contorno, spugna ad alta densità accoppiata con tessuto liscio o velluto, cuscinetti per orologi, cornici in cartone e divisori idonei al contatto alimentare per praline e cioccolato."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Dove vengono prodotte le scatole Blosbox e dove spedite?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Tutta la progettazione CAD, la fresatura a V, la stampa a caldo Heidelberg e l'assemblaggio automatizzato avvengono nel nostro stabilimento di Skopje, in Macedonia del Nord. La nostra posizione nearshore in Europa garantisce consegne rapide in Italia, Svizzera, Germania, Francia, Svezia e in tutta Europa — permettendovi di evitare i lunghi ritardi del trasporto marittimo dall'Asia ottenendo al contempo prezzi diretti di fabbrica altrettanto competitivi, o persino migliori."
+                    }
+                }
+            ]
         }
     ]
 }
@@ -375,6 +522,36 @@
                     </div>
                 </article>
             </div>
+            <!-- B2B Manufacturing & Procurement FAQ -->
+            <section class="b2b-faq-section" id="faq">
+                <div class="b2b-faq-header">
+                    <span class="b2b-faq-badge" data-i18n="custom_faq_badge">FAQ PRODUZIONE B2B & PROGETTAZIONE</span>
+                    <h2 data-i18n="custom_faq_title">Domande Frequenti sulla Produzione di Scatole Rigide Personalizzate</h2>
+                    <p data-i18n="custom_faq_sub">Dettagli tecnici su minimi d'ordine (MOQ), spessori del cartone, campioni fisici, interni fustellati e spedizioni in Europa.</p>
+                </div>
+                <div class="b2b-faq-list">
+                    <details class="b2b-faq-item" open>
+                        <summary><span data-i18n="custom_faq_q1">Qual è il quantitativo minimo d'ordine (MOQ) e come funziona il trasporto su Europallet?</span><span class="b2b-faq-icon">+</span></summary>
+                        <div class="b2b-faq-answer" data-i18n="custom_faq_a1">Tutte le scatole rigide Blosbox sono prodotte su ordinazione a partire da 100 pezzi per modello (nessuna vendita al dettaglio di pezzi singoli). Gli ordini standard e medio-grandi viaggiano su Europallet via camion: poiché i trasportatori applicano una tariffa base per posto bancale, consigliamo 300–500+ pezzi (o la combinazione di più formati nello stesso ordine) per riempire l'Europallet. Per piccoli quantitativi in cui il trasporto su camion non resulta conveniente, consigliamo la spedizione espressa per via aerea.</div>
+                    </details>
+                    <details class="b2b-faq-item">
+                        <summary><span data-i18n="custom_faq_q2">Come scegliere lo spessore del cartone rigido tra 1,2 mm, 1,5 mm, 2,0 mm, 2,5 mm e 3,0 mm?</span><span class="b2b-faq-icon">+</span></summary>
+                        <div class="b2b-faq-answer" data-i18n="custom_faq_a2">Produciamo in cinque spessori standard di cartone rigido ad alta densità: 1,2 mm, 1,5 mm, 2,0 mm, 2,5 mm e 3,0 mm. Gli spessori 1,2 mm e 1,5 mm sono perfetti per astucci gioielli, scatole per cioccolatini, piccoli accessori moda e packaging per piccoli dispositivi elettronici. Gli spessori 2,0 mm e 2,5 mm fresati a V garantiscono angoli vivi a 90° per scatole orologi, profumeria con battuta, scatole per pelletteria e portafogli, ed esclusive scatole per cravatte. Gli spessori 2,5 mm e 3,0 mm sono progettati per bottiglie di vino e distillati, kit VIP, grandi cofanetti premio, scatole esclusive per abiti da sposa e confezioni per abiti sartoriali.</div>
+                    </details>
+                    <details class="b2b-faq-item">
+                        <summary><span data-i18n="custom_faq_q3">È possibile approvare un campione completo o ricevere campioni gratuiti dei materiali di rivestimento?</span><span class="b2b-faq-icon">+</span></summary>
+                        <div class="b2b-faq-answer" data-i18n="custom_faq_a3">Sì — una volta concordato il prezzo unitario offriamo due opzioni: (1) Campione Fisico Completo: Il nostro atelier realizza la scatola nelle misure esatte con carta di rivestimento, stampa a caldo e interno fustellato. Confermando l'ordine, il costo di fustelle e cliché viene detratto dal totale dell'ordine (resta escluso solo il costo vivo di produzione del campione). (2) Campioni Gratuiti dei Materiali: Se preferite evitare i costi di realizzazione del campione, possiamo inviarvi gratuitamente i campioni delle nostre carte e finiture — pagherete solo la spedizione aerea leggera pari all'invio di una busta postale.</div>
+                    </details>
+                    <details class="b2b-faq-item">
+                        <summary><span data-i18n="custom_faq_q4">Quali tipologie di interni su misura realizzate?</span><span class="b2b-faq-icon">+</span></summary>
+                        <div class="b2b-faq-answer" data-i18n="custom_faq_a4">Produciamo interni in spugna EVA fustellata a contorno, spugna ad alta densità accoppiata con tessuto liscio o velluto, cuscinetti per orologi, cornici in cartone e divisori idonei al contatto alimentare per praline e cioccolato.</div>
+                    </details>
+                    <details class="b2b-faq-item">
+                        <summary><span data-i18n="custom_faq_q5">Dove vengono prodotte le scatole Blosbox e dove spedite?</span><span class="b2b-faq-icon">+</span></summary>
+                        <div class="b2b-faq-answer" data-i18n="custom_faq_a5">Tutta la progettazione CAD, la fresatura a V, la stampa a caldo Heidelberg e l'assemblaggio automatizzato avvengono nel nostro stabilimento di Skopje, in Macedonia del Nord. La nostra posizione nearshore in Europa garantisce consegne rapide in Italia, Svizzera, Germania, Francia, Svezia e in tutta Europa — permettendovi di evitare i lunghi ritardi del trasporto marittimo dall'Asia ottenendo al contempo prezzi diretti di fabbrica altrettanto competitivi, o persino migliori.</div>
+                    </details>
+                </div>
+            </section>
         </div>
     </section>
 
@@ -408,7 +585,7 @@
         </div>
     </footer>
 
-    <script src="../translations.js?v=56"></script>
+    <script src="../translations.js?v=57"></script>
     <script src="../i18n.js?v=42"></script>
     <script src="../script.js?v=55"></script>
 

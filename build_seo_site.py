@@ -202,6 +202,18 @@ def pre_render_html(base_html, lang, lang_dict, filename):
                 if isinstance(ent.get("mainEntityOfPage"), dict):
                     if ent["mainEntityOfPage"].get("@id") == en_page_url:
                         ent["mainEntityOfPage"]["@id"] = page_url
+                if etype == "FAQPage":
+                    if ent.get("@id") == f"{en_page_url}#faq":
+                        ent["@id"] = f"{page_url}#faq"
+                    ent["inLanguage"] = lang
+                    if isinstance(ent.get("mainEntity"), list):
+                        for idx, q_item in enumerate(ent["mainEntity"], start=1):
+                            qk = f"{page_key}_faq_q{idx}"
+                            ak = f"{page_key}_faq_a{idx}"
+                            if qk in lang_dict:
+                                q_item["name"] = re.sub(r"<[^>]+>", "", lang_dict[qk]).replace("&amp;", "&")
+                            if ak in lang_dict and isinstance(q_item.get("acceptedAnswer"), dict):
+                                q_item["acceptedAnswer"]["text"] = re.sub(r"<[^>]+>", "", lang_dict[ak]).replace("&amp;", "&")
                 if etype in ("Product", "Service", "Article", "WebPage", "CollectionPage", "AboutPage", "WebApplication"):
                     if title_key in lang_dict:
                         if "headline" in ent:

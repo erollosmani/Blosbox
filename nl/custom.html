@@ -53,12 +53,12 @@
     <link rel="stylesheet" href="../styles.css?v=56">
     <style>
         .hero.custom-hub-hero {
-            padding: 2rem 4% 2.2rem 4% !important;
-            overflow-y: auto !important;
+            padding: 2.6rem 4% 3rem 4% !important;
+            height: auto !important;
+            min-height: calc(100vh - 10.5vh - 8vh - 12px) !important;
+            overflow-y: visible !important;
             text-align: center;
-            display: flex !important;
-            align-items: center;
-            justify-content: center;
+            display: block !important;
         }
         .custom-hub-container {
             max-width: 1320px;
@@ -182,6 +182,106 @@
             padding-left: 4px;
         }
 
+        /* B2B Procurement & Engineering FAQ Accordion */
+        .b2b-faq-section {
+            margin-top: 1.2rem;
+            padding-top: 2.2rem;
+            border-top: 1px solid rgba(164, 140, 119, 0.35);
+            text-align: left;
+        }
+        .b2b-faq-header {
+            text-align: center;
+            max-width: 860px;
+            margin: 0 auto 1.6rem auto;
+        }
+        .b2b-faq-badge {
+            display: inline-block;
+            font-size: 0.72rem;
+            font-weight: 700;
+            letter-spacing: 1.6px;
+            text-transform: uppercase;
+            color: #7c624b;
+            margin-bottom: 0.35rem;
+        }
+        .b2b-faq-header h2 {
+            font-family: var(--font-heading);
+            font-size: 1.85rem;
+            line-height: 1.24;
+            color: var(--dark-top);
+            margin-bottom: 0.5rem;
+        }
+        .b2b-faq-header p {
+            font-size: 0.98rem;
+            line-height: 1.55;
+            color: #4A443D;
+        }
+        .b2b-faq-list {
+            max-width: 1020px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+        }
+        .b2b-faq-item {
+            background: #FAF6F0;
+            border: 1px solid rgba(164, 140, 119, 0.32);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 14px rgba(48, 44, 39, 0.04);
+            transition: border-color 0.25s ease, box-shadow 0.25s ease;
+        }
+        .b2b-faq-item[open] {
+            border-color: var(--brown-accent);
+            box-shadow: 0 8px 22px rgba(48, 44, 39, 0.09);
+        }
+        .b2b-faq-item summary {
+            list-style: none;
+            cursor: pointer;
+            padding: 1.05rem 1.35rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+            font-family: var(--font-heading);
+            font-size: 1.08rem;
+            font-weight: 600;
+            color: var(--dark-top);
+            line-height: 1.35;
+            user-select: none;
+        }
+        .b2b-faq-item summary::-webkit-details-marker {
+            display: none;
+        }
+        .b2b-faq-icon {
+            flex-shrink: 0;
+            width: 26px;
+            height: 26px;
+            border-radius: 50%;
+            background: rgba(164, 140, 119, 0.18);
+            color: #5c4632;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-family: var(--font-body);
+            font-size: 1.1rem;
+            font-weight: 700;
+            line-height: 1;
+            transition: transform 0.25s ease, background 0.25s ease, color 0.25s ease;
+        }
+        .b2b-faq-item[open] .b2b-faq-icon {
+            transform: rotate(45deg);
+            background: var(--dark-top);
+            color: var(--cream-main);
+        }
+        .b2b-faq-answer {
+            padding: 0 1.35rem 1.15rem 1.35rem;
+            font-size: 0.95rem;
+            line-height: 1.62;
+            color: #3d3731;
+            border-top: 1px solid rgba(164, 140, 119, 0.18);
+            padding-top: 0.85rem;
+        }
+
         @media (max-width: 1024px) {
             .hero.custom-hub-hero {
                 display: block !important;
@@ -269,6 +369,53 @@
                 ]
             },
             "inLanguage": "nl"
+        },
+        {
+            "@type": "FAQPage",
+            "@id": "https://www.blosbox.com/nl/custom.html#faq",
+            "inLanguage": "nl",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "Wat is jullie minimale afname (MOQ) en hoe werkt verzending per europallet?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Alle rigide dozen van Blosbox worden op bestelling geproduceerd vanaf 100 stuks per model (geen losse winkelverkoop). Reguliere en grotere orders verzenden wij veilig op europallets per vrachtwagen — vanwege het basistarief per palletplaats adviseren wij 300–500+ stuks (of gecombineerde doosformaten) om een europallet optimaal te vullen. Voor kleinere aantallen waarbij vrachtwagenvervoer niet rendabel is, adviseren wij snelle express-luchtvracht."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Hoe kies ik tussen 1,2 mm, 1,5 mm, 2,0 mm, 2,5 mm en 3,0 mm massief grijsbord?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Wij produceren in vijf standaarddiktes massief grijsbord: 1,2 mm, 1,5 mm, 2,0 mm, 2,5 mm en 3,0 mm. 1,2 mm en 1,5 mm zijn ideaal voor sieradendoosjes, ringdoosjes, chocoladedozen, kleine modeaccessoires en verpakkingen voor kleine elektronica. 2,0 mm en 2,5 mm V-gegroefd karton geven strakke 90°-hoeken voor horlogedozen, parfum-halsdozen, portemonneedozen en exclusieve stropdas- & cravatverpakkingen. 2,5 mm en 3,0 mm zwaar V-gegroefd grijsbord zijn ontworpen voor wijn- & drankflessen, VIP-relatiegeschenken, grote awardkisten, exclusieve trouwjurkdozen en maatpakverpakkingen."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Kunnen wij een fysiek doossample of gratis materiaalstalen ontvangen vóór productie?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Ja — na afstemming van de stuksprijs bieden wij twee opties: (1) Volledig Pre-Productiesample: Ons atelier maakt een fysieke doos op uw exacte formaat inclusief bekledingspapier, foliedruk en gestanst interieur. Bij plaatsing van de serieorder worden de malkosten (stansmessen en clichés) verrekend met het totaalbedrag (alleen de maakloon-kosten van het sample zelf worden niet verrekend). (2) Gratis Materiaalstalen per Envelop: Wilt u samplekosten vermijden, dan sturen wij u gratis stalen van onze afwerkingsmaterialen toe — u betaalt enkel de lage luchtpostkosten vergelijkbaar met een briefzending."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Welke op maat gemaakte interieurs en inlays produceren jullie?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Wij produceren contourgestanst EVA-schuim, hoge-dichtheid schuim gelamineerd met glad textiel of fluweel, horlogekussens, kartonnen kaders en voedselveilige vakverdelers voor chocolade en pralines."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Waar worden Blosbox verpakkingen geproduceerd en leveren jullie in Nederland en België?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Alle engineering, V-grooving, Heidelberg-foliedruk en geautomatiseerde assemblage vinden in eigen huis plaats in onze fabriek in Skopje, Noord-Macedonië. Onze Europese nearshore-locatie zorgt voor snelle levering aan Nederland, België, Duitsland, Frankrijk, Zweden en heel Europa — zodat u lange Aziatische zeevrachtvertragingen vermijdt en tegelijkertijd profiteert van minstens zo scherpe — of zelfs betere — directe fabrieksprijzen."
+                    }
+                }
+            ]
         }
     ]
 }
@@ -375,6 +522,36 @@
                     </div>
                 </article>
             </div>
+            <!-- B2B Manufacturing & Procurement FAQ -->
+            <section class="b2b-faq-section" id="faq">
+                <div class="b2b-faq-header">
+                    <span class="b2b-faq-badge" data-i18n="custom_faq_badge">VEELGESTELDE VRAGEN B2B-PRODUCTIE</span>
+                    <h2 data-i18n="custom_faq_title">Veelgestelde Vragen over Luxe Dozen op Maat & B2B-Productie</h2>
+                    <p data-i18n="custom_faq_sub">Praktische informatie over minimale afname (MOQ), kartondiktes, fysieke samples, schuiminterieurs en europallet-levering.</p>
+                </div>
+                <div class="b2b-faq-list">
+                    <details class="b2b-faq-item" open>
+                        <summary><span data-i18n="custom_faq_q1">Wat is jullie minimale afname (MOQ) en hoe werkt verzending per europallet?</span><span class="b2b-faq-icon">+</span></summary>
+                        <div class="b2b-faq-answer" data-i18n="custom_faq_a1">Alle rigide dozen van Blosbox worden op bestelling geproduceerd vanaf 100 stuks per model (geen losse winkelverkoop). Reguliere en grotere orders verzenden wij veilig op europallets per vrachtwagen — vanwege het basistarief per palletplaats adviseren wij 300–500+ stuks (of gecombineerde doosformaten) om een europallet optimaal te vullen. Voor kleinere aantallen waarbij vrachtwagenvervoer niet rendabel is, adviseren wij snelle express-luchtvracht.</div>
+                    </details>
+                    <details class="b2b-faq-item">
+                        <summary><span data-i18n="custom_faq_q2">Hoe kies ik tussen 1,2 mm, 1,5 mm, 2,0 mm, 2,5 mm en 3,0 mm massief grijsbord?</span><span class="b2b-faq-icon">+</span></summary>
+                        <div class="b2b-faq-answer" data-i18n="custom_faq_a2">Wij produceren in vijf standaarddiktes massief grijsbord: 1,2 mm, 1,5 mm, 2,0 mm, 2,5 mm en 3,0 mm. 1,2 mm en 1,5 mm zijn ideaal voor sieradendoosjes, ringdoosjes, chocoladedozen, kleine modeaccessoires en verpakkingen voor kleine elektronica. 2,0 mm en 2,5 mm V-gegroefd karton geven strakke 90°-hoeken voor horlogedozen, parfum-halsdozen, portemonneedozen en exclusieve stropdas- &amp; cravatverpakkingen. 2,5 mm en 3,0 mm zwaar V-gegroefd grijsbord zijn ontworpen voor wijn- &amp; drankflessen, VIP-relatiegeschenken, grote awardkisten, exclusieve trouwjurkdozen en maatpakverpakkingen.</div>
+                    </details>
+                    <details class="b2b-faq-item">
+                        <summary><span data-i18n="custom_faq_q3">Kunnen wij een fysiek doossample of gratis materiaalstalen ontvangen vóór productie?</span><span class="b2b-faq-icon">+</span></summary>
+                        <div class="b2b-faq-answer" data-i18n="custom_faq_a3">Ja — na afstemming van de stuksprijs bieden wij twee opties: (1) Volledig Pre-Productiesample: Ons atelier maakt een fysieke doos op uw exacte formaat inclusief bekledingspapier, foliedruk en gestanst interieur. Bij plaatsing van de serieorder worden de malkosten (stansmessen en clichés) verrekend met het totaalbedrag (alleen de maakloon-kosten van het sample zelf worden niet verrekend). (2) Gratis Materiaalstalen per Envelop: Wilt u samplekosten vermijden, dan sturen wij u gratis stalen van onze afwerkingsmaterialen toe — u betaalt enkel de lage luchtpostkosten vergelijkbaar met een briefzending.</div>
+                    </details>
+                    <details class="b2b-faq-item">
+                        <summary><span data-i18n="custom_faq_q4">Welke op maat gemaakte interieurs en inlays produceren jullie?</span><span class="b2b-faq-icon">+</span></summary>
+                        <div class="b2b-faq-answer" data-i18n="custom_faq_a4">Wij produceren contourgestanst EVA-schuim, hoge-dichtheid schuim gelamineerd met glad textiel of fluweel, horlogekussens, kartonnen kaders en voedselveilige vakverdelers voor chocolade en pralines.</div>
+                    </details>
+                    <details class="b2b-faq-item">
+                        <summary><span data-i18n="custom_faq_q5">Waar worden Blosbox verpakkingen geproduceerd en leveren jullie in Nederland en België?</span><span class="b2b-faq-icon">+</span></summary>
+                        <div class="b2b-faq-answer" data-i18n="custom_faq_a5">Alle engineering, V-grooving, Heidelberg-foliedruk en geautomatiseerde assemblage vinden in eigen huis plaats in onze fabriek in Skopje, Noord-Macedonië. Onze Europese nearshore-locatie zorgt voor snelle levering aan Nederland, België, Duitsland, Frankrijk, Zweden en heel Europa — zodat u lange Aziatische zeevrachtvertragingen vermijdt en tegelijkertijd profiteert van minstens zo scherpe — of zelfs betere — directe fabrieksprijzen.</div>
+                    </details>
+                </div>
+            </section>
         </div>
     </section>
 
@@ -408,7 +585,7 @@
         </div>
     </footer>
 
-    <script src="../translations.js?v=56"></script>
+    <script src="../translations.js?v=57"></script>
     <script src="../i18n.js?v=42"></script>
     <script src="../script.js?v=55"></script>
 

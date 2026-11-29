@@ -53,12 +53,12 @@
     <link rel="stylesheet" href="../styles.css?v=56">
     <style>
         .hero.custom-hub-hero {
-            padding: 2rem 4% 2.2rem 4% !important;
-            overflow-y: auto !important;
+            padding: 2.6rem 4% 3rem 4% !important;
+            height: auto !important;
+            min-height: calc(100vh - 10.5vh - 8vh - 12px) !important;
+            overflow-y: visible !important;
             text-align: center;
-            display: flex !important;
-            align-items: center;
-            justify-content: center;
+            display: block !important;
         }
         .custom-hub-container {
             max-width: 1320px;
@@ -182,6 +182,106 @@
             padding-left: 4px;
         }
 
+        /* B2B Procurement & Engineering FAQ Accordion */
+        .b2b-faq-section {
+            margin-top: 1.2rem;
+            padding-top: 2.2rem;
+            border-top: 1px solid rgba(164, 140, 119, 0.35);
+            text-align: left;
+        }
+        .b2b-faq-header {
+            text-align: center;
+            max-width: 860px;
+            margin: 0 auto 1.6rem auto;
+        }
+        .b2b-faq-badge {
+            display: inline-block;
+            font-size: 0.72rem;
+            font-weight: 700;
+            letter-spacing: 1.6px;
+            text-transform: uppercase;
+            color: #7c624b;
+            margin-bottom: 0.35rem;
+        }
+        .b2b-faq-header h2 {
+            font-family: var(--font-heading);
+            font-size: 1.85rem;
+            line-height: 1.24;
+            color: var(--dark-top);
+            margin-bottom: 0.5rem;
+        }
+        .b2b-faq-header p {
+            font-size: 0.98rem;
+            line-height: 1.55;
+            color: #4A443D;
+        }
+        .b2b-faq-list {
+            max-width: 1020px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+        }
+        .b2b-faq-item {
+            background: #FAF6F0;
+            border: 1px solid rgba(164, 140, 119, 0.32);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 14px rgba(48, 44, 39, 0.04);
+            transition: border-color 0.25s ease, box-shadow 0.25s ease;
+        }
+        .b2b-faq-item[open] {
+            border-color: var(--brown-accent);
+            box-shadow: 0 8px 22px rgba(48, 44, 39, 0.09);
+        }
+        .b2b-faq-item summary {
+            list-style: none;
+            cursor: pointer;
+            padding: 1.05rem 1.35rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+            font-family: var(--font-heading);
+            font-size: 1.08rem;
+            font-weight: 600;
+            color: var(--dark-top);
+            line-height: 1.35;
+            user-select: none;
+        }
+        .b2b-faq-item summary::-webkit-details-marker {
+            display: none;
+        }
+        .b2b-faq-icon {
+            flex-shrink: 0;
+            width: 26px;
+            height: 26px;
+            border-radius: 50%;
+            background: rgba(164, 140, 119, 0.18);
+            color: #5c4632;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-family: var(--font-body);
+            font-size: 1.1rem;
+            font-weight: 700;
+            line-height: 1;
+            transition: transform 0.25s ease, background 0.25s ease, color 0.25s ease;
+        }
+        .b2b-faq-item[open] .b2b-faq-icon {
+            transform: rotate(45deg);
+            background: var(--dark-top);
+            color: var(--cream-main);
+        }
+        .b2b-faq-answer {
+            padding: 0 1.35rem 1.15rem 1.35rem;
+            font-size: 0.95rem;
+            line-height: 1.62;
+            color: #3d3731;
+            border-top: 1px solid rgba(164, 140, 119, 0.18);
+            padding-top: 0.85rem;
+        }
+
         @media (max-width: 1024px) {
             .hero.custom-hub-hero {
                 display: block !important;
@@ -269,6 +369,53 @@
                 ]
             },
             "inLanguage": "mk"
+        },
+        {
+            "@type": "FAQPage",
+            "@id": "https://www.blosbox.com/mk/custom.html#faq",
+            "inLanguage": "mk",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "Која е минималната количина за нарачка (MOQ) и како функционира транспортот со европалета?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Сите тврди кутии на Blosbox се изработуваат по нарачка почнувајќи од 100 парчиња по модел (не вршиме малопродажба на единечни кутии). Стандардните и поголемите нарачки се транспортираат на европалети со камион — препорачуваме 300–500+ парчиња (или комбинирање на повеќе димензии одеднаш) за економично пополнување на европалетата. За помали количини каде камионскиот транспорт не е исплатлив, препорачуваме брза експресна авионска испорака."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Како да изберам помеѓу дебелина на картон од 1,2mm, 1,5mm, 2,0mm, 2,5mm и 3,0mm?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Произведуваме во пет стандардни дебелини на тврд картон: 1,2mm, 1,5mm, 2,0mm, 2,5mm и 3,0mm. Дебелините од 1,2mm и 1,5mm се идеални за кутии за накит, прстени, кутии за чоколади, мали модни додатоци и пакувања за мали електронски уреди. Картонот од 2,0mm и 2,5mm со V-жлеб дава остри агли од 90° за кутии за часовници, парфеми со врат, паричници и ексклузивни пакувања за вратоврски (кравати). Дебелините од 2,5mm и 3,0mm се наменети за шишиња вино и пијалаци, VIP сетови, големи кутии за плакети, како и ексклузивни кутии за венчаници и костуми."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Дали можеме да одобриме физички примерок од кутијата или да добиеме бесплатни мостри од материјалите?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Да — по договорот за единечната цена нудиме две практични опции: (1) Целосен Примерок од Кутија: Нашето ателје изработува комплетен примерок со точни димензии, облога, топол печат и влошок. При реализација на нарачката, цената на калапите (штанцните и клишеата) се одбива од вкупната сума (не се одбива само трошокот за изработка на самиот примерок). (2) Бесплатни Мостри од Обложни Материјали: Доколку сакате да ги избегнете трошоците за изработка на примерок, можеме бесплатно да ви испратиме мостри од нашите завршни материјали — вие ја покривате само минималната авионска поштарина како за обично писмо."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Какви внатрешни влошки по мерка произведувате?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Изработуваме контурно штанцана EVA пена, компактен сунѓер ламиниран со мазен текстил или плиш, перничиња за часовници, картонски рамки и прегради за чоколади и пралини безбедни за храна."
+                    }
+                },
+                {
+                    "@type": "Question",
+                    "name": "Каде се произведуваат кутиите на Blosbox и каде испорачувате?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Целиот инженеринг, V-жлебување, Heidelberg топол печат и автоматизирано склопување се одвиваат во нашата фабрика во Скопје, Северна Македонија. Нашата европска локација овозможува брза и сигурна испорака низ Германија, Шведска, Франција, Италија, Швајцарија и цела Европа — со што ги избегнувате долгите поморски доцнења од Азија, а добивате исто толку конкурентни — па дури и подобри — директни фабрички цени."
+                    }
+                }
+            ]
         }
     ]
 }
@@ -375,6 +522,36 @@
                     </div>
                 </article>
             </div>
+            <!-- B2B Manufacturing & Procurement FAQ -->
+            <section class="b2b-faq-section" id="faq">
+                <div class="b2b-faq-header">
+                    <span class="b2b-faq-badge" data-i18n="custom_faq_badge">ЧЕСТО ПОСТАВУВАНИ ПРАШАЊА ЗА B2B ПРОИЗВОДСТВО</span>
+                    <h2 data-i18n="custom_faq_title">Често Поставувани Прашања за Изработка на Луксузни Тврди Кутии</h2>
+                    <p data-i18n="custom_faq_sub">Клучни информации за минимална количина (MOQ), дебелина на картон, мостри пред производство, сунѓерести влошки и транспорт со европалета.</p>
+                </div>
+                <div class="b2b-faq-list">
+                    <details class="b2b-faq-item" open>
+                        <summary><span data-i18n="custom_faq_q1">Која е минималната количина за нарачка (MOQ) и како функционира транспортот со европалета?</span><span class="b2b-faq-icon">+</span></summary>
+                        <div class="b2b-faq-answer" data-i18n="custom_faq_a1">Сите тврди кутии на Blosbox се изработуваат по нарачка почнувајќи од 100 парчиња по модел (не вршиме малопродажба на единечни кутии). Стандардните и поголемите нарачки се транспортираат на европалети со камион — препорачуваме 300–500+ парчиња (или комбинирање на повеќе димензии одеднаш) за економично пополнување на европалетата. За помали количини каде камионскиот транспорт не е исплатлив, препорачуваме брза експресна авионска испорака.</div>
+                    </details>
+                    <details class="b2b-faq-item">
+                        <summary><span data-i18n="custom_faq_q2">Како да изберам помеѓу дебелина на картон од 1,2mm, 1,5mm, 2,0mm, 2,5mm и 3,0mm?</span><span class="b2b-faq-icon">+</span></summary>
+                        <div class="b2b-faq-answer" data-i18n="custom_faq_a2">Произведуваме во пет стандардни дебелини на тврд картон: 1,2mm, 1,5mm, 2,0mm, 2,5mm и 3,0mm. Дебелините од 1,2mm и 1,5mm се идеални за кутии за накит, прстени, кутии за чоколади, мали модни додатоци и пакувања за мали електронски уреди. Картонот од 2,0mm и 2,5mm со V-жлеб дава остри агли од 90° за кутии за часовници, парфеми со врат, паричници и ексклузивни пакувања за вратоврски (кравати). Дебелините од 2,5mm и 3,0mm се наменети за шишиња вино и пијалаци, VIP сетови, големи кутии за плакети, како и ексклузивни кутии за венчаници и костуми.</div>
+                    </details>
+                    <details class="b2b-faq-item">
+                        <summary><span data-i18n="custom_faq_q3">Дали можеме да одобриме физички примерок од кутијата или да добиеме бесплатни мостри од материјалите?</span><span class="b2b-faq-icon">+</span></summary>
+                        <div class="b2b-faq-answer" data-i18n="custom_faq_a3">Да — по договорот за единечната цена нудиме две практични опции: (1) Целосен Примерок од Кутија: Нашето ателје изработува комплетен примерок со точни димензии, облога, топол печат и влошок. При реализација на нарачката, цената на калапите (штанцните и клишеата) се одбива од вкупната сума (не се одбива само трошокот за изработка на самиот примерок). (2) Бесплатни Мостри од Обложни Материјали: Доколку сакате да ги избегнете трошоците за изработка на примерок, можеме бесплатно да ви испратиме мостри од нашите завршни материјали — вие ја покривате само минималната авионска поштарина како за обично писмо.</div>
+                    </details>
+                    <details class="b2b-faq-item">
+                        <summary><span data-i18n="custom_faq_q4">Какви внатрешни влошки по мерка произведувате?</span><span class="b2b-faq-icon">+</span></summary>
+                        <div class="b2b-faq-answer" data-i18n="custom_faq_a4">Изработуваме контурно штанцана EVA пена, компактен сунѓер ламиниран со мазен текстил или плиш, перничиња за часовници, картонски рамки и прегради за чоколади и пралини безбедни за храна.</div>
+                    </details>
+                    <details class="b2b-faq-item">
+                        <summary><span data-i18n="custom_faq_q5">Каде се произведуваат кутиите на Blosbox и каде испорачувате?</span><span class="b2b-faq-icon">+</span></summary>
+                        <div class="b2b-faq-answer" data-i18n="custom_faq_a5">Целиот инженеринг, V-жлебување, Heidelberg топол печат и автоматизирано склопување се одвиваат во нашата фабрика во Скопје, Северна Македонија. Нашата европска локација овозможува брза и сигурна испорака низ Германија, Шведска, Франција, Италија, Швајцарија и цела Европа — со што ги избегнувате долгите поморски доцнења од Азија, а добивате исто толку конкурентни — па дури и подобри — директни фабрички цени.</div>
+                    </details>
+                </div>
+            </section>
         </div>
     </section>
 
@@ -408,7 +585,7 @@
         </div>
     </footer>
 
-    <script src="../translations.js?v=56"></script>
+    <script src="../translations.js?v=57"></script>
     <script src="../i18n.js?v=42"></script>
     <script src="../script.js?v=55"></script>
 
