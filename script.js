@@ -84,53 +84,242 @@ document.addEventListener('DOMContentLoaded', () => {
     // Note: createContactModal is moved below out of DOMContentLoaded to run synchronously on load
 });
 
+function getQuoteLangDict() {
+    const lang = (window.i18n && window.i18n.currentLang) || document.documentElement.lang || 'en';
+    if (typeof translations !== 'undefined' && translations[lang]) {
+        return translations[lang];
+    }
+    return (typeof translations !== 'undefined' && translations.en) ? translations.en : {};
+}
+
+function qt(key, fallback) {
+    const d = getQuoteLangDict();
+    return d[key] || fallback;
+}
+
+function detectPageIndustry() {
+    const p = (window.location.pathname || '').toLowerCase();
+    if (p.includes('jewellery') || p.includes('ring')) return 'Jewellery Packaging';
+    if (p.includes('watch')) return 'Watches Packaging';
+    if (p.includes('cosmetic')) return 'Cosmetics & Fragrance';
+    if (p.includes('gift') || p.includes('wine') || p.includes('award')) return 'Corporate, Wine & Spirits';
+    if (p.includes('chocolate')) return 'Chocolates & Confectionery';
+    if (p.includes('leather')) return 'Leather Goods & Fashion';
+    return 'Custom Rigid Boxes (General)';
+}
+
+function refreshQuoteModalTranslations() {
+    const modal = document.getElementById('contactModal');
+    if (!modal) return;
+    modal.querySelectorAll('[data-i18n]').forEach(el => {
+        const k = el.getAttribute('data-i18n');
+        const val = qt(k, null);
+        if (val) el.innerHTML = val;
+    });
+    modal.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
+        const k = el.getAttribute('data-i18n-placeholder');
+        const val = qt(k, null);
+        if (val) el.setAttribute('placeholder', val);
+    });
+}
+
 function createContactModal() {
     if (document.getElementById('contactModal')) return;
     const modalHtml = `
         <div class="modal-overlay" id="contactModal">
-            <div class="modal-container">
-                <div class="modal-close" id="closeModal">✕</div>
-                <div class="modal-content">
+            <div class="modal-container b2b-quote-dialog">
+                <div class="modal-close" id="closeModal" aria-label="Close">✕</div>
+                <div class="b2b-quote-header">
+                    <span class="b2b-quote-badge" data-i18n="qm_badge">DIRECT EUROPEAN FACTORY · SKOPJE</span>
                     <h2 data-i18n="request_quote_btn">Request a Quote</h2>
-                    <div class="modal-info">
-                        <p>Hoshimin 216-b, Skopje 1000<br>North Macedonia</p>
-                        <p>Email: <a href="mailto:contact@blosbox.com">contact@blosbox.com</a></p>
-                        <p>Phone: <a href="tel:+38975222228">+389 75 222228</a></p>
+                    <div class="b2b-quote-direct-strip">
+                        <span>✉️ <a href="mailto:contact@blosbox.com">contact@blosbox.com</a></span>
+                        <span>📞 <a href="tel:+38975222228">+389 75 222228</a></span>
                     </div>
+                </div>
+
+                <form id="b2bQuoteForm" enctype="multipart/form-data">
+                    <input type="hidden" name="_template" value="table">
+                    <input type="hidden" name="_captcha" value="false">
+                    <input type="hidden" name="source_page" id="qm-source-page" value="">
+
+                    <div class="b2b-quote-grid">
+                        <div class="b2b-q-field">
+                            <label for="qm-name"><span data-i18n="qm_lbl_name">Company / Contact Name</span> <span class="req">*</span></label>
+                            <input type="text" id="qm-name" name="company_or_contact" data-i18n-placeholder="qm_ph_name" placeholder="e.g. Maison Nord / Anna Lind" required>
+                        </div>
+
+                        <div class="b2b-q-field">
+                            <label for="qm-email"><span data-i18n="qm_lbl_email">Business Email</span> <span class="req">*</span></label>
+                            <input type="email" id="qm-email" name="email" data-i18n-placeholder="qm_ph_email" placeholder="purchasing@yourbrand.com" required>
+                        </div>
+
+                        <div class="b2b-q-field">
+                            <label for="qm-phone" data-i18n="qm_lbl_phone">Phone / WhatsApp (Optional)</label>
+                            <input type="tel" id="qm-phone" name="phone" data-i18n-placeholder="qm_ph_phone" placeholder="+49 ... / +46 ...">
+                        </div>
+
+                        <div class="b2b-q-field">
+                            <label for="qm-country"><span data-i18n="qm_lbl_country">Delivery City & Country</span> <span class="req">*</span></label>
+                            <input type="text" id="qm-country" name="delivery_location" data-i18n-placeholder="qm_ph_country" placeholder="e.g. Stockholm, Sweden" required>
+                        </div>
+
+                        <div class="b2b-q-field">
+                            <label for="qm-industry"><span data-i18n="qm_lbl_industry">Product / Industry</span> <span class="req">*</span></label>
+                            <input type="text" id="qm-industry" name="product_or_industry" data-i18n-placeholder="qm_ph_industry" placeholder="e.g. Perfume, Electronics, Fashion, Wine, Jewellery..." required>
+                        </div>
+
+                        <div class="b2b-q-field">
+                            <label for="qm-specs"><span data-i18n="qm_lbl_specs">Dimensions (L×W×H mm) & Qty</span> <span class="req">*</span></label>
+                            <input type="text" id="qm-specs" name="dimensions_and_quantity" data-i18n-placeholder="qm_ph_specs" placeholder="e.g. 140×140×65 mm · 500 pcs" required>
+                        </div>
+
+                        <div class="b2b-q-field full">
+                            <label for="qm-notes" data-i18n="qm_lbl_notes">Box Style, Board Thickness, Finishes & Insert Notes</label>
+                            <textarea id="qm-notes" name="project_notes" rows="2" data-i18n-placeholder="qm_ph_notes" placeholder="e.g. Neck-style box, 2.0mm board, black velvet, gold foil logo, contour-cut foam insert..."></textarea>
+                        </div>
+
+                        <div class="b2b-q-field full">
+                            <div class="b2b-q-attach-bar">
+                                <span class="b2b-q-attach-info" id="qm-file-status" data-i18n="qm_attach_empty">📎 Optional: Attach Logo, Photo, or CAD (.pdf, .ai, .png, .jpg)</span>
+                                <label class="b2b-q-attach-btn" for="qm-file-input">
+                                    <span data-i18n="qm_attach_btn">Choose File</span>
+                                    <input type="file" id="qm-file-input" name="attachment" accept=".pdf,.ai,.eps,.svg,.png,.jpg,.jpeg,.webp" style="display:none;">
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="b2b-quote-actions">
+                        <button type="submit" class="b2b-quote-submit-btn" id="qm-submit-btn" data-i18n="qm_btn_submit">Send B2B Quote Request →</button>
+                        <span class="b2b-quote-foot-note" data-i18n="qm_foot_note">MOQ from 100 pcs · Delivered directly to our Skopje engineering team</span>
+                    </div>
+                </form>
+
+                <div class="b2b-quote-success" id="b2bQuoteSuccess" style="display:none;">
+                    <div class="b2b-quote-success-icon">✓</div>
+                    <h3 data-i18n="qm_success_title">Quote Request Received!</h3>
+                    <p id="qm-success-desc" data-i18n="qm_success_desc">Thank you! Your specifications have been delivered to contact@blosbox.com. Our team will review your project and reply shortly with unit pricing and shipping options.</p>
+                    <button type="button" class="b2b-quote-submit-btn" id="qm-done-btn" data-i18n="qm_btn_done">Close Window</button>
                 </div>
             </div>
         </div>
     `;
     document.body.insertAdjacentHTML('beforeend', modalHtml);
 
-    // Bind event listeners to close the modal
     const modal = document.getElementById('contactModal');
     const closeBtn = document.getElementById('closeModal');
-    if (modal && closeBtn) {
-        closeBtn.onclick = (e) => {
-            e.stopPropagation();
-            modal.classList.remove('active');
-        };
+    const doneBtn = document.getElementById('qm-done-btn');
+    const fileInput = document.getElementById('qm-file-input');
+    const fileStatus = document.getElementById('qm-file-status');
+    const form = document.getElementById('b2bQuoteForm');
+    const successView = document.getElementById('b2bQuoteSuccess');
+    const submitBtn = document.getElementById('qm-submit-btn');
+
+    const closeModal = () => {
+        if (modal) modal.classList.remove('active');
+    };
+
+    if (closeBtn) closeBtn.onclick = (e) => { e.stopPropagation(); closeModal(); };
+    if (doneBtn) doneBtn.onclick = () => {
+        closeModal();
+        setTimeout(() => {
+            if (form) { form.reset(); form.style.display = 'block'; }
+            if (successView) successView.style.display = 'none';
+            if (fileStatus) fileStatus.textContent = qt('qm_attach_empty', '📎 Optional: Attach Logo, Photo, or CAD (.pdf, .ai, .png, .jpg)');
+        }, 350);
+    };
+    if (modal) {
         modal.onclick = (e) => {
-            if (e.target === modal) {
-                modal.classList.remove('active');
-            }
+            if (e.target === modal) closeModal();
         };
-        
-        // Keydown Escape handler for close accessibility
-        document.addEventListener('keydown', (e) => {
-            if (e.key === 'Escape') {
-                modal.classList.remove('active');
+    }
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && modal && modal.classList.contains('active')) closeModal();
+    });
+
+    if (fileInput && fileStatus) {
+        fileInput.addEventListener('change', () => {
+            if (fileInput.files && fileInput.files[0]) {
+                fileStatus.textContent = `📎 ${fileInput.files[0].name}`;
+            } else {
+                fileStatus.textContent = qt('qm_attach_empty', '📎 Optional: Attach Logo, Photo, or CAD (.pdf, .ai, .png, .jpg)');
+            }
+        });
+    }
+
+    if (form) {
+        form.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const origText = submitBtn.innerHTML;
+            submitBtn.disabled = true;
+            submitBtn.textContent = qt('qm_btn_sending', 'Sending...');
+
+            const fd = new FormData(form);
+            const company = (document.getElementById('qm-name').value || 'B2B Client').trim();
+            const email = (document.getElementById('qm-email').value || '').trim();
+            const country = (document.getElementById('qm-country').value || '').trim();
+            const specs = (document.getElementById('qm-specs').value || '').trim();
+            fd.append('_subject', `B2B Quote Request: ${company} (${country}) — ${specs}`);
+            fd.append('_replyto', email);
+            document.getElementById('qm-source-page').value = window.location.href;
+            fd.set('source_page', window.location.href);
+
+            const hasFile = fileInput && fileInput.files && fileInput.files.length > 0;
+            if (!hasFile) {
+                fd.delete('attachment');
+            }
+
+            let sent = false;
+            try {
+                if (hasFile) {
+                    const r1 = await Promise.race([
+                        fetch('https://formsubmit.co/contact@blosbox.com', { method: 'POST', body: fd }),
+                        new Promise((_, rej) => setTimeout(() => rej(new Error('Timeout')), 15000))
+                    ]);
+                    if (r1 && r1.ok) sent = true;
+                }
+                if (!sent) {
+                    const r2 = await Promise.race([
+                        fetch('https://formsubmit.co/ajax/contact@blosbox.com', {
+                            method: 'POST',
+                            body: fd,
+                            headers: { 'Accept': 'application/json' }
+                        }),
+                        new Promise((_, rej) => setTimeout(() => rej(new Error('Timeout')), 15000))
+                    ]);
+                    if (r2 && r2.ok) sent = true;
+                }
+            } catch (err) {
+                console.warn('Quote form network note:', err);
+            }
+
+            submitBtn.disabled = false;
+            submitBtn.innerHTML = origText;
+
+            if (sent) {
+                form.style.display = 'none';
+                successView.style.display = 'block';
+            } else {
+                const phone = (document.getElementById('qm-phone').value || '').trim();
+                const ind = (document.getElementById('qm-industry').value || '').trim();
+                const notes = (document.getElementById('qm-notes').value || '').trim();
+                const subj = encodeURIComponent(`B2B Quote Request — ${company} (${country})`);
+                const body = encodeURIComponent(
+                    `Company / Contact: ${company}\nEmail: ${email}\nPhone: ${phone}\nDelivery Location: ${country}\nProduct / Industry: ${ind}\nDimensions & Qty: ${specs}\n\nNotes:\n${notes}`
+                );
+                window.location.href = `mailto:contact@blosbox.com?subject=${subj}&body=${body}`;
             }
         });
     }
 }
 createContactModal();
 
-
 function showContactModal() {
     const modal = document.getElementById('contactModal');
-    if (modal) modal.classList.add('active');
+    if (!modal) return;
+    refreshQuoteModalTranslations();
+    modal.classList.add('active');
 }
 
 /**
