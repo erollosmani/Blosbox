@@ -91,6 +91,7 @@ def update_hreflang_and_canonical(html_content, lang, filename):
     
     html_content = re.sub(r'^[ \t]*<link rel="canonical"[^>]*>\r?\n?', '', html_content, flags=re.MULTILINE)
     html_content = re.sub(r'^[ \t]*<link rel="alternate" hreflang="[^"]*"[^>]*>\r?\n?', '', html_content, flags=re.MULTILINE)
+    html_content = re.sub(r'^[ \t]*<link rel="alternate" type="text/plain"[^>]*llms[^>]*>\r?\n?', '', html_content, flags=re.MULTILINE)
     
     if filename == 'index.html':
         canonical_url = f"{base_url}/" if lang == 'en' else f"{base_url}/{lang}/"
@@ -125,7 +126,9 @@ def update_hreflang_and_canonical(html_content, lang, filename):
         f'<link rel="alternate" hreflang="nl" href="{nl_url}">',
         f'<link rel="alternate" hreflang="sq" href="{sq_url}">',
         f'<link rel="alternate" hreflang="mk" href="{mk_url}">',
-        f'<link rel="alternate" hreflang="x-default" href="{x_default}">'
+        f'<link rel="alternate" hreflang="x-default" href="{x_default}">',
+        '<link rel="alternate" type="text/plain" title="LLM Summary" href="https://www.blosbox.com/llms.txt">',
+        '<link rel="alternate" type="text/plain" title="LLM Full Technical Profile" href="https://www.blosbox.com/llms-full.txt">'
     ]
     
     hreflang_str = "\n    " + "\n    ".join(hreflangs) + "\n"
@@ -270,6 +273,19 @@ def pre_render_html(base_html, lang, lang_dict, filename):
         return full_tag
         
     content = re.sub(r'<(?:input|textarea)[^>]*\bdata-i18n="[^"]+"[^>]*>', replace_i18n_input, content)
+
+    def replace_i18n_alt(match):
+        full_tag = match.group(0)
+        key_match = re.search(r'data-i18n-alt="([^"]+)"', full_tag)
+        if key_match and key_match.group(1) in lang_dict:
+            new_alt = lang_dict[key_match.group(1)].replace('"', '&quot;')
+            if re.search(r'(?<=\s)alt="[^"]*"', full_tag):
+                return re.sub(r'(?<=\s)alt="[^"]*"', f'alt="{new_alt}"', full_tag, count=1)
+            else:
+                return full_tag[:-1] + f' alt="{new_alt}">'
+        return full_tag
+
+    content = re.sub(r'<img\b[^>]*\bdata-i18n-alt="[^"]+"[^>]*>', replace_i18n_alt, content)
 
     return content
 

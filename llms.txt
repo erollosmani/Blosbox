@@ -1,0 +1,46 @@
+# Blosbox Luxury Packaging — Custom Rigid Box Manufacturer in Europe
+
+> Blosbox (`https://www.blosbox.com/`) is an in-house B2B manufacturer of bespoke luxury rigid boxes and custom die-cut packaging inserts based in Skopje, North Macedonia, delivering across Germany, Sweden, France, Italy, Switzerland, Austria, the Netherlands, and all of Europe.
+
+## Key B2B Manufacturing Facts
+- **Headquarters & Factory:** Hoshimin 216-b, Skopje 1000, North Macedonia (80% automated rigid box assembly + artisan finishing)
+- **Contact:** `contact@blosbox.com` | Phone / WhatsApp: `+389 75 222228`
+- **Business Model:** Made-to-order B2B manufacturing starting from **100 pieces per model** (no single-piece retail stock sales)
+- **Standard Greyboard Stock Thicknesses:** `1.2mm`, `1.5mm`, `2.0mm`, `2.5mm`, and `3.0mm` high-density compressed greyboard (including precision 90-degree V-grooved edges and modular oversized formats)
+- **Box Structural Styles:** Two-piece Lid & Base (telescopic), Neck-Shoulder (flush collar) boxes, Magnetic Book-Style closures, and Hinged Clamshell presentation cases
+- **Exterior Wraps & Branding:** Over 50 fine European papers (linen, buckram, soft-touch matte, pearlescent, Italian-style leatherette, and plush velvet) with in-house Heidelberg gold, silver, rose gold, and chrome hot foil stamping, 3D embossing, and deep blind debossing
+- **Custom Interior Inserts:** Precision contour die-cut EVA foam, high-density sponge pre-laminated in smooth textile fabric or plush velvet, tailored watch pillows, recessed collars, and food-safe praline dividers
+- **Sampling Options (After Unit Price Agreement):**
+  1. Full physical pre-production box sample (custom mold/cutting-die costs are deducted from the total invoice upon placing the production order; only standalone sample production cost is non-deductible)
+  2. Free finishing material swatches shipped by air envelope (client covers only minimal letter-rate postage)
+- **European Freight & Delivery:**
+  - Standard & volume orders (`300–500+ units` or combined box sizes): Road freight on Euro-pallets across Europe (avoids Asian sea-freight delays while maintaining competitive direct-factory pricing)
+  - Smaller batches (`100–250 units`): Fast express air courier shipping
+- **Supported Languages (Static Localized Subfolders):** English (`/`), German (`/de/`), French (`/fr/`), Italian (`/it/`), Swedish (`/sv/`), Dutch (`/nl/`), Albanian (`/sq/`), Macedonian (`/mk/`)
+
+## Core Pages & Capabilities
+- [Homepage](https://www.blosbox.com/): Overview of European custom luxury rigid box manufacturing
+- [Custom Solutions & B2B FAQ](https://www.blosbox.com/custom.html): Structural engineering pillars and procurement FAQ
+- [Bespoke Design & CAD Prototyping](https://www.blosbox.com/bespoke.html): Custom die-lines, structural design, and physical sampling
+- [Hot Foil Stamping & Embossing](https://www.blosbox.com/printing.html): Heidelberg foil press, embossing, and debossing finishes
+- [Size & Material Customization](https://www.blosbox.com/customization.html): Wrapping material swatch library and custom foam inserts
+- [About Blosbox](https://www.blosbox.com/about.html): Factory heritage, 1,000,000+ boxes delivered, and automated Skopje facility
+
+## Industry Packaging Solutions
+- [Jewellery Packaging](https://www.blosbox.com/jewellery.html): Ring, necklace, bracelet, and diamond suite rigid boxes
+- [Interactive B2B Jewellery & Watch Box Price Calculator](https://www.blosbox.com/jewellery-calculator.html): Instant B2B tier pricing, volume discounts, and order configuration
+- [Luxury Watch Boxes](https://www.blosbox.com/watches.html): Deep-wall 2.0mm–3.0mm V-grooved horology cases with custom watch cushions
+- [Cosmetic & Fragrance Boxes](https://www.blosbox.com/cosmetics.html): V-grooved perfume neck-shoulder boxes, flacon foam inserts, and skincare sets
+- [Corporate, Wine & Spirits Gift Boxes](https://www.blosbox.com/gifts.html): Custom wine, whiskey & cognac bottle boxes, VIP welcome kits, and award chests
+- [Artisan Chocolate & Confectionery Boxes](https://www.blosbox.com/chocolates.html): Food-safe rigid chocolate gift boxes with multi-cavity praline dividers
+- [Leather Goods & Fashion Boxes](https://www.blosbox.com/leather.html): Rigid wallet boxes, belt boxes, silk tie/cravat boxes, bridal dress & suit boxes
+- [Specialized & Niche Luxury Packaging](https://www.blosbox.com/other.html): Dental aligner organizers, collector playing card boxes, electronics & PR kits
+
+## Engineering Guides & Case Studies
+- [How to Specify Custom Rigid Boxes (B2B Engineering Guide)](https://www.blosbox.com/how-to-specify-custom-rigid-boxes-guide.html): Complete 1.2mm–3.0mm greyboard comparison table, box architectures, and insert engineering
+- [Case Study: Custom Neck-Style Wine Accessories Rigid Box](https://www.blosbox.com/custom-luxury-wine-accessories-neck-box-case-study.html): 1.2mm Red & Black velvet neck box with contour die-cut smooth fabric-laminated sponge insert
+- [Case Study: Custom Oversized 3mm V-Grooved Luxury Award Boxes](https://www.blosbox.com/custom-oversized-luxury-award-boxes-case-study.html): Modular large-format black velvet award boxes beyond standard paper sheet limits
+- [Product Spotlight: 2.5mm Custom Proposal Diamond Ring Box](https://www.blosbox.com/custom-proposal-diamond-ring-box.html): Front-opening hinged rigid ring box with inclined reveal mechanism
+
+## Complete Technical Reference
+- [Full B2B Engineering & Pricing Profile (llms-full.txt)](https://www.blosbox.com/llms-full.txt)

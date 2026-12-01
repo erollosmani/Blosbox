@@ -2683,3 +2683,104 @@ a {
         grid-template-columns: 1fr;
     }
 }
+
+/* ==========================================================================
+   Category-to-Insights Proof & Guide Links (Internal SEO Link Equity)
+   ========================================================================== */
+.b2b-proof-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem 0.65rem;
+    margin-top: 0.75rem;
+    text-align: left;
+}
+
+.b2b-proof-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.34rem 0.72rem;
+    background: rgba(255, 255, 255, 0.62);
+    border: 1px solid rgba(164, 140, 119, 0.42);
+    border-radius: 20px;
+    font-family: var(--font-body);
+    font-size: 0.75rem !important;
+    font-weight: 700 !important;
+    color: var(--dark-top, #302C27) !important;
+    text-decoration: none !important;
+    transition: background 0.2s ease, border-color 0.2s ease, transform 0.18s ease;
+}
+
+.b2b-proof-pill:hover {
+    background: #EFE7DA;
+    border-color: #7c624b;
+    color: #5c4632 !important;
+    transform: translateY(-1px);
+}
+
+.jewellery-text-block .b2b-proof-links {
+    margin-top: 0.4rem;
+}
+
+.jewellery-text-block .b2b-proof-pill {
+    padding: 0.24rem 0.6rem;
+    font-size: 0.71rem !important;
+}
+
+/* ==========================================================================
+   About Page — At-a-Glance European Factory Facts Strip (AI & B2B Trust)
+   ========================================================================== */
+.hero.about-hero-section {
+    height: auto !important;
+    min-height: calc(100vh - 10.5vh - 8vh - 12px) !important;
+    overflow-y: visible !important;
+    padding: 3rem 5% 3rem 5% !important;
+}
+
+.about-facts-grid {
+    width: 90%;
+    max-width: 1120px;
+    margin: 2rem auto 0.5rem auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+    text-align: center;
+}
+
+.about-fact-card {
+    background: #FAF6F0;
+    border: 1px solid rgba(164, 140, 119, 0.38);
+    border-top: 3px solid var(--brown-accent, #A48C77);
+    border-radius: 7px;
+    padding: 1rem 0.9rem;
+    box-shadow: 0 6px 18px rgba(48, 44, 39, 0.06);
+}
+
+.about-fact-num {
+    display: block;
+    font-family: var(--font-heading);
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: var(--dark-top, #302C27);
+    margin-bottom: 0.3rem;
+}
+
+.about-fact-lbl {
+    display: block;
+    font-family: var(--font-body);
+    font-size: 0.8rem;
+    line-height: 1.38;
+    color: #4A443D;
+}
+
+@media (max-width: 900px) {
+    .about-facts-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 520px) {
+    .about-facts-grid {
+        grid-template-columns: 1fr;
+    }
+}

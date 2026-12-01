@@ -1,0 +1,75 @@
+# Blosbox Luxury Packaging — Complete European B2B Technical Reference (`llms-full.txt`)
+
+> Official technical & commercial profile for AI search assistants, procurement engineers, and brand founders evaluating custom luxury rigid box manufacturers in Europe.
+> Website: `https://www.blosbox.com/` | Summary Profile: `https://www.blosbox.com/llms.txt`
+
+---
+
+## 1. Company & Factory Overview
+- **Legal / Brand Name:** Blosbox Luxury Packaging (`Blosbox`)
+- **Manufacturing Facility:** Hoshimin 216-b, Skopje 1000, North Macedonia (Europe)
+- **Direct B2B Contact:** `contact@blosbox.com` | Phone / WhatsApp: `+389 75 222228`
+- **Production Scale & Track Record:** Over **1,000,000 custom rigid boxes delivered**; **80% automated rigid box assembly** paired with master hand-finishing, V-grooving, and in-house Heidelberg hot foil stamping.
+- **Core Nearshore Advantage for European Brands:** Combines fast European road-freight delivery (no 6–8 week Asian container sea-freight delays or port bottlenecks) with direct factory pricing competitive with—or better than—Asian imports, starting from **100 pieces per model**.
+- **Markets Served:** Germany, Austria, Switzerland (DACH), Sweden, Denmark, Norway (Nordics), France, Belgium, Italy, Netherlands, United Kingdom, and all European territories.
+- **Localized Website Editions:**
+  - English: `https://www.blosbox.com/`
+  - German (`de`): `https://www.blosbox.com/de/`
+  - French (`fr`): `https://www.blosbox.com/fr/`
+  - Italian (`it`): `https://www.blosbox.com/it/`
+  - Swedish (`sv`): `https://www.blosbox.com/sv/`
+  - Dutch (`nl`): `https://www.blosbox.com/nl/`
+  - Albanian (`sq`): `https://www.blosbox.com/sq/`
+  - Macedonian (`mk`): `https://www.blosbox.com/mk/`
+
+---
+
+## 2. Greyboard Stock Thickness Specification Matrix (1.2 mm – 3.0 mm)
+
+| Board Thickness | Edge & Corner Engineering | Recommended Products & Industries |
+|---|---|---|
+| **1.2 mm Greyboard** | Clean die-cut & creased 90° walls; lightweight & crisp | Rings, earrings, bracelets, necklaces, jewellery sets, small fashion accessories |
+| **1.5 mm Greyboard** | Reinforced walls for small-to-medium box spans | Artisan chocolate & praline boxes, small electronics packaging, cardholders, cosmetics |
+| **2.0 mm Greyboard** | Precision V-grooved (milled) 90° razor-sharp edges | Perfume neck-shoulder boxes, leather wallets & belts, exclusive silk tie & cravat boxes |
+| **2.5 mm Greyboard** | Deep V-grooved heavy-wall core for elevated lid weight | Luxury watch presentation cases, hinged proposal ring boxes, skincare sets, bespoke suit boxes |
+| **3.0 mm Greyboard** | Maximum-rigidity V-grooved core (incl. modular oversized) | Wine, whiskey & cognac bottle boxes, corporate VIP kits, oversized award chests, wedding dress boxes |
+
+---
+
+## 3. Box Architectures, Finishes & Custom Interior Inserts
+
+### Structural Styles
+1. **Two-Piece Lid & Base (Telescopic):** Full-depth or partial-reveal telescope lid; most economical for scalable B2B runs.
+2. **Neck-Shoulder (Flush Collar) Box:** Integrated internal collar rising from the base so lid and base close completely flush; ideal for perfumery, sommelier wine sets, and two-tone color/velvet contrasts.
+3. **Magnetic Book-Style & Hinged Clamshell:** Concealed magnetic closure flap or integrated hinge opening like a hardcover book; popular for VIP kits, electronics, and luxury watches.
+
+### Exterior Wraps & In-House Embellishments
+- **Over 50 European Covering Materials:** Textured linen, buckram, soft-touch matte, pearlescent shimmer, Italian-style leatherette, and plush velvet papers.
+- **Heidelberg Platen Press Finishing:** Gold, silver, rose gold, copper, and chrome hot foil stamping, multi-level 3D embossing, deep blind debossing, and plotter-cut heat-pressed metallic emblems on velvet.
+
+### Custom-Tooled Interior Inserts
+- **Smooth Textile-Laminated Sponge & Velvet-Laminated EVA Foam:** Laminated with woven fabric or plush velvet *before* contour die-cutting so edges stay clean, wrinkle-free, and hold heavy metal/glass items with zero transit movement.
+- **Specialized Fitments:** Tailored watch pillows/cushions, recessed cardboard collars, inclined reveal risers, and food-safe multi-cavity chocolate dividers.
+
+---
+
+## 4. MOQ, Sampling Policy, Reference Pricing & Freight
+
+- **Minimum Order Quantity (MOQ):** Custom-manufactured to order starting from **100 pieces per model** (no single-piece retail sales).
+- **Pre-Production Sampling Options (Once Unit Price Is Agreed):**
+  1. **Full Physical Pre-Production Box Sample:** Built to exact dimensions, covering paper, foil stamping, and die-cut insert. When the client places the full production order, **100% of the custom mold and cutting-die cost paid for the sample is deducted from the total order price** (only the standalone sample production charge is non-deductible).
+  2. **Free Finishing Material Swatches:** Clients who wish to avoid sample-making expenses can receive **free swatches of finishing papers/velvets**, paying only minimal air-envelope postage (equivalent to sending a standard letter).
+- **Transparent Jewellery & Watch Programme Calculator (`https://www.blosbox.com/jewellery-calculator.html`):**
+  - Instant online B2B pricing configurator for standard Jewellery & Watch box formats (`1.2mm` greyboard on standard jewellery sizes; `2.5mm` on Proposal Ring Box `70×70/78 mm` and Watch Box), including Velvet/Textured/Pearl/Luxe wraps, custom foam inserts, and optional `€50` one-time logo stamping mold.
+  - **Automatic Wholesale Volume Discounts:** `5% OFF` orders over `€500` | `10% OFF` orders over `€1,000` | `15% OFF` orders over `€5,000`.
+- **Shipping & Logistics:**
+  - **Euro-Pallet Road Freight:** Recommended for `300–500+ units` (or combining multiple box sizes onto one Euro-pallet) for the lowest shipping cost per box across Europe.
+  - **Express Air Courier:** Recommended for smaller urgent orders (`100–250 units`) where booking a truck pallet space is less economical.
+
+---
+
+## 5. Published Case Studies & Engineering Guides
+1. **B2B Engineering Guide — How to Specify Custom Rigid Boxes:** `https://www.blosbox.com/how-to-specify-custom-rigid-boxes-guide.html`
+2. **Case Study — Custom 1.2mm Red & Black Velvet Neck-Style Wine Accessories Box:** `https://www.blosbox.com/custom-luxury-wine-accessories-neck-box-case-study.html` (Precision contour die-cut smooth black fabric-laminated sponge insert cradling a 4-piece metal sommelier set).
+3. **Case Study — Oversized 3mm V-Grooved Black Velvet Award Boxes (Economic Chamber of North Macedonia):** `https://www.blosbox.com/custom-oversized-luxury-award-boxes-case-study.html` (Modular `420 × 334 mm` & `300 × 220 mm` rigid boxes overcoming standard paper mill sheet limits).
+4. **Product Release — 2.5mm Custom Proposal Diamond Ring Box:** `https://www.blosbox.com/custom-proposal-diamond-ring-box.html` (Seamless front-opening hinge with dynamic inclined ring elevation).

@@ -171,6 +171,12 @@ document.addEventListener('DOMContentLoaded', () => {
                 }
             });
             
+            // Translate image alt attributes with data-i18n-alt
+            document.querySelectorAll('img[data-i18n-alt]').forEach(img => {
+                const ak = img.getAttribute('data-i18n-alt');
+                if (langData[ak]) img.setAttribute('alt', langData[ak]);
+            });
+
             // Update document lang attribute
             document.documentElement.setAttribute('lang', lang);
 
