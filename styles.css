@@ -2784,3 +2784,47 @@ a {
         grid-template-columns: 1fr;
     }
 }
+
+/* ==========================================================================
+   Video Case Study Showcase Player (Portrait & Landscape Support)
+   ========================================================================== */
+.article-video-stage {
+    background: #1a1715;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1.5rem 1rem;
+}
+
+.article-video-stage video {
+    display: block;
+    max-height: 72vh;
+    max-width: 100%;
+    width: auto;
+    border-radius: 8px;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+    background: #000;
+}
+
+.insights-video-badge {
+    position: absolute;
+    bottom: 14px;
+    left: 14px;
+    background: rgba(28, 25, 23, 0.88);
+    color: #fff;
+    border: 1px solid rgba(197, 160, 89, 0.65);
+    padding: 0.35rem 0.75rem;
+    border-radius: 999px;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    backdrop-filter: blur(4px);
+    z-index: 2;
+}
+
+.insights-featured-img-wrap {
+    position: relative;
+}

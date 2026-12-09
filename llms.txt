@@ -43,5 +43,7 @@
 - [Case Study: Custom Oversized 3mm V-Grooved Luxury Award Boxes](https://www.blosbox.com/custom-oversized-luxury-award-boxes-case-study.html): Modular large-format black velvet award boxes beyond standard paper sheet limits
 - [Product Spotlight: 2.5mm Custom Proposal Diamond Ring Box](https://www.blosbox.com/custom-proposal-diamond-ring-box.html): Front-opening hinged rigid ring box with inclined reveal mechanism
 
+- [Video Case Study: MILA Dental Aligner Rigid Box with Dividers](https://www.blosbox.com/custom-dental-aligner-rigid-box-case-study.html): 2.5mm thick white leather-textured book-style rigid box with gold hot foil and multi-slot tray dividers for dental/medical brands
+
 ## Complete Technical Reference
 - [Full B2B Engineering & Pricing Profile (llms-full.txt)](https://www.blosbox.com/llms-full.txt)

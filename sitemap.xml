@@ -4,7 +4,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.blosbox.com/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/"/>
@@ -23,7 +23,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/de/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/"/>
@@ -42,7 +42,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/fr/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/"/>
@@ -61,7 +61,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/it/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/"/>
@@ -80,7 +80,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/sv/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/"/>
@@ -99,7 +99,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/nl/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/"/>
@@ -118,7 +118,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/sq/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/"/>
@@ -137,7 +137,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/mk/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/"/>
@@ -156,7 +156,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/about.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/about.html"/>
@@ -175,7 +175,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/de/about.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/about.html"/>
@@ -194,7 +194,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/fr/about.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/about.html"/>
@@ -213,7 +213,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/it/about.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/about.html"/>
@@ -232,7 +232,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/sv/about.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/about.html"/>
@@ -251,7 +251,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/nl/about.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/about.html"/>
@@ -270,7 +270,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/sq/about.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/about.html"/>
@@ -289,7 +289,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/mk/about.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/about.html"/>
@@ -308,7 +308,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/products.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/products.html"/>
@@ -347,7 +347,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/de/products.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/products.html"/>
@@ -386,7 +386,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/fr/products.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/products.html"/>
@@ -425,7 +425,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/it/products.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/products.html"/>
@@ -464,7 +464,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/sv/products.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/products.html"/>
@@ -503,7 +503,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/nl/products.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/products.html"/>
@@ -542,7 +542,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/sq/products.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/products.html"/>
@@ -581,7 +581,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/mk/products.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/products.html"/>
@@ -620,7 +620,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/custom.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/custom.html"/>
@@ -647,7 +647,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/de/custom.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/custom.html"/>
@@ -674,7 +674,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/fr/custom.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/custom.html"/>
@@ -701,7 +701,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/it/custom.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/custom.html"/>
@@ -728,7 +728,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/sv/custom.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/custom.html"/>
@@ -755,7 +755,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/nl/custom.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/custom.html"/>
@@ -782,7 +782,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/sq/custom.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/custom.html"/>
@@ -809,7 +809,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/mk/custom.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/custom.html"/>
@@ -836,7 +836,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/bespoke.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/bespoke.html"/>
@@ -855,7 +855,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/de/bespoke.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/bespoke.html"/>
@@ -874,7 +874,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/fr/bespoke.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/bespoke.html"/>
@@ -893,7 +893,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/it/bespoke.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/bespoke.html"/>
@@ -912,7 +912,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/sv/bespoke.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/bespoke.html"/>
@@ -931,7 +931,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/nl/bespoke.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/bespoke.html"/>
@@ -950,7 +950,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/sq/bespoke.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/bespoke.html"/>
@@ -969,7 +969,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/mk/bespoke.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/bespoke.html"/>
@@ -988,7 +988,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/printing.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/printing.html"/>
@@ -1007,7 +1007,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/de/printing.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/printing.html"/>
@@ -1026,7 +1026,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/fr/printing.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/printing.html"/>
@@ -1045,7 +1045,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/it/printing.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/printing.html"/>
@@ -1064,7 +1064,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/sv/printing.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/printing.html"/>
@@ -1083,7 +1083,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/nl/printing.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/printing.html"/>
@@ -1102,7 +1102,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/sq/printing.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/printing.html"/>
@@ -1121,7 +1121,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/mk/printing.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/printing.html"/>
@@ -1140,7 +1140,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/customization.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/customization.html"/>
@@ -1255,7 +1255,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/de/customization.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/customization.html"/>
@@ -1370,7 +1370,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/fr/customization.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/customization.html"/>
@@ -1485,7 +1485,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/it/customization.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/customization.html"/>
@@ -1600,7 +1600,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/sv/customization.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/customization.html"/>
@@ -1715,7 +1715,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/nl/customization.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/customization.html"/>
@@ -1830,7 +1830,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/sq/customization.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/customization.html"/>
@@ -1945,7 +1945,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/mk/customization.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/customization.html"/>
@@ -2060,7 +2060,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/jewellery.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/jewellery.html"/>
@@ -2087,7 +2087,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/de/jewellery.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/jewellery.html"/>
@@ -2114,7 +2114,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/fr/jewellery.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/jewellery.html"/>
@@ -2141,7 +2141,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/it/jewellery.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/jewellery.html"/>
@@ -2168,7 +2168,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/sv/jewellery.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/jewellery.html"/>
@@ -2195,7 +2195,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/nl/jewellery.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/jewellery.html"/>
@@ -2222,7 +2222,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/sq/jewellery.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/jewellery.html"/>
@@ -2249,7 +2249,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/mk/jewellery.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/jewellery.html"/>
@@ -2276,7 +2276,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/jewellery-calculator.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/jewellery-calculator.html"/>
@@ -2303,7 +2303,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/de/jewellery-calculator.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/jewellery-calculator.html"/>
@@ -2330,7 +2330,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/fr/jewellery-calculator.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/jewellery-calculator.html"/>
@@ -2357,7 +2357,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/it/jewellery-calculator.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/jewellery-calculator.html"/>
@@ -2384,7 +2384,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/sv/jewellery-calculator.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/jewellery-calculator.html"/>
@@ -2411,7 +2411,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/nl/jewellery-calculator.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/jewellery-calculator.html"/>
@@ -2438,7 +2438,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/sq/jewellery-calculator.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/jewellery-calculator.html"/>
@@ -2465,7 +2465,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/mk/jewellery-calculator.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/jewellery-calculator.html"/>
@@ -2492,7 +2492,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/watches.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/watches.html"/>
@@ -2527,7 +2527,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/de/watches.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/watches.html"/>
@@ -2562,7 +2562,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/fr/watches.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/watches.html"/>
@@ -2597,7 +2597,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/it/watches.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/watches.html"/>
@@ -2632,7 +2632,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/sv/watches.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/watches.html"/>
@@ -2667,7 +2667,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/nl/watches.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/watches.html"/>
@@ -2702,7 +2702,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/sq/watches.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/watches.html"/>
@@ -2737,7 +2737,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/mk/watches.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/watches.html"/>
@@ -2772,7 +2772,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/leather.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/leather.html"/>
@@ -2807,7 +2807,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/de/leather.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/leather.html"/>
@@ -2842,7 +2842,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/fr/leather.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/leather.html"/>
@@ -2877,7 +2877,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/it/leather.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/leather.html"/>
@@ -2912,7 +2912,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/sv/leather.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/leather.html"/>
@@ -2947,7 +2947,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/nl/leather.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/leather.html"/>
@@ -2982,7 +2982,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/sq/leather.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/leather.html"/>
@@ -3017,7 +3017,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/mk/leather.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/leather.html"/>
@@ -3052,7 +3052,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/chocolates.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/chocolates.html"/>
@@ -3075,7 +3075,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/de/chocolates.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/chocolates.html"/>
@@ -3098,7 +3098,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/fr/chocolates.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/chocolates.html"/>
@@ -3121,7 +3121,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/it/chocolates.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/chocolates.html"/>
@@ -3144,7 +3144,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/sv/chocolates.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/chocolates.html"/>
@@ -3167,7 +3167,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/nl/chocolates.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/chocolates.html"/>
@@ -3190,7 +3190,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/sq/chocolates.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/chocolates.html"/>
@@ -3213,7 +3213,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/mk/chocolates.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/chocolates.html"/>
@@ -3236,7 +3236,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/gifts.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/gifts.html"/>
@@ -3267,7 +3267,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/de/gifts.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/gifts.html"/>
@@ -3298,7 +3298,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/fr/gifts.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/gifts.html"/>
@@ -3329,7 +3329,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/it/gifts.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/gifts.html"/>
@@ -3360,7 +3360,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/sv/gifts.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/gifts.html"/>
@@ -3391,7 +3391,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/nl/gifts.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/gifts.html"/>
@@ -3422,7 +3422,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/sq/gifts.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/gifts.html"/>
@@ -3453,7 +3453,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/mk/gifts.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/gifts.html"/>
@@ -3484,7 +3484,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/cosmetics.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/cosmetics.html"/>
@@ -3515,7 +3515,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/de/cosmetics.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/cosmetics.html"/>
@@ -3546,7 +3546,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/fr/cosmetics.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/cosmetics.html"/>
@@ -3577,7 +3577,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/it/cosmetics.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/cosmetics.html"/>
@@ -3608,7 +3608,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/sv/cosmetics.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/cosmetics.html"/>
@@ -3639,7 +3639,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/nl/cosmetics.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/cosmetics.html"/>
@@ -3670,7 +3670,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/sq/cosmetics.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/cosmetics.html"/>
@@ -3701,7 +3701,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/mk/cosmetics.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/cosmetics.html"/>
@@ -3732,7 +3732,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/insights.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/insights.html"/>
@@ -3749,6 +3749,10 @@
       <image:title>Artisan rigid box crafting with die-cut greyboard and gold foil logo by Blosbox</image:title>
     </image:image>
     <image:image>
+      <image:loc>https://www.blosbox.com/Other/Dental_aligner_boxes.webp</image:loc>
+      <image:title>Custom rigid dental aligner organizer box with multi-slot dividers by Blosbox</image:title>
+    </image:image>
+    <image:image>
       <image:loc>https://www.blosbox.com/Insights/Case%20studies/custom-luxury-wine-accessories-neck-box-blosbox.jpg</image:loc>
       <image:title>Custom neck-style red and black velvet rigid wine accessories box with contour die-cut sponge insert by Blosbox</image:title>
     </image:image>
@@ -3763,7 +3767,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/de/insights.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/insights.html"/>
@@ -3780,6 +3784,10 @@
       <image:title>Handwerkliche Fertigung starrer Luxusboxen mit Graupappe, Überzugspapier und Goldfolienlogo bei Blosbox</image:title>
     </image:image>
     <image:image>
+      <image:loc>https://www.blosbox.com/Other/Dental_aligner_boxes.webp</image:loc>
+      <image:title>Starre Aligner-Aufbewahrungsbox mit Mehrkammereinlage von Blosbox</image:title>
+    </image:image>
+    <image:image>
       <image:loc>https://www.blosbox.com/Insights/Case%20studies/custom-luxury-wine-accessories-neck-box-blosbox.jpg</image:loc>
       <image:title>Rot-schwarze Samt-Halsschachtel für Wein-Accessoires mit konturgestanzter Textilschaum-Einlage von Blosbox</image:title>
     </image:image>
@@ -3794,7 +3802,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/fr/insights.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/insights.html"/>
@@ -3811,6 +3819,10 @@
       <image:title>Fabrication artisanale de coffrets rigides avec carton gris découpé et marquage à chaud or chez Blosbox</image:title>
     </image:image>
     <image:image>
+      <image:loc>https://www.blosbox.com/Other/Dental_aligner_boxes.webp</image:loc>
+      <image:title>Boîte rigide organisateur d&#x27;aligneurs dentaires multi-compartiments par Blosbox</image:title>
+    </image:image>
+    <image:image>
       <image:loc>https://www.blosbox.com/Insights/Case%20studies/custom-luxury-wine-accessories-neck-box-blosbox.jpg</image:loc>
       <image:title>Coffret à gorge en velours rouge et noir pour accessoires de vin avec mousse laminée découpée au contour par Blosbox</image:title>
     </image:image>
@@ -3825,7 +3837,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/it/insights.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/insights.html"/>
@@ -3842,6 +3854,10 @@
       <image:title>Lavorazione artigianale di scatole rigide con cartone grigio fustellato e stampa oro a caldo Blosbox</image:title>
     </image:image>
     <image:image>
+      <image:loc>https://www.blosbox.com/Other/Dental_aligner_boxes.webp</image:loc>
+      <image:title>Scatola rigida porta allineatori dentali multi-scomparto Blosbox</image:title>
+    </image:image>
+    <image:image>
       <image:loc>https://www.blosbox.com/Insights/Case%20studies/custom-luxury-wine-accessories-neck-box-blosbox.jpg</image:loc>
       <image:title>Scatola con collo in velluto rosso e nero per accessori vino con spugna laminata fustellata Blosbox</image:title>
     </image:image>
@@ -3856,7 +3872,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/sv/insights.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/insights.html"/>
@@ -3873,6 +3889,10 @@
       <image:title>Hantverksmässig tillverkning av lyxförpackningar med stansad gråpapp och guldfoliering hos Blosbox</image:title>
     </image:image>
     <image:image>
+      <image:loc>https://www.blosbox.com/Other/Dental_aligner_boxes.webp</image:loc>
+      <image:title>Specialanpassad styv förvaringsask för tandskenor med flerfacksinlägg från Blosbox</image:title>
+    </image:image>
+    <image:image>
       <image:loc>https://www.blosbox.com/Insights/Case%20studies/custom-luxury-wine-accessories-neck-box-blosbox.jpg</image:loc>
       <image:title>Röd och svart sammetshalsask för vintillbehör med konturstansat tyglaminerat skuminlägg från Blosbox</image:title>
     </image:image>
@@ -3887,7 +3907,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/nl/insights.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/insights.html"/>
@@ -3904,6 +3924,10 @@
       <image:title>Ambachtelijke vervaardiging van luxe dozen met gestanst grijsbord en goudfolie bij Blosbox</image:title>
     </image:image>
     <image:image>
+      <image:loc>https://www.blosbox.com/Other/Dental_aligner_boxes.webp</image:loc>
+      <image:title>Rigide opbergdoos op maat voor dental aligners met vakverdeling van Blosbox</image:title>
+    </image:image>
+    <image:image>
       <image:loc>https://www.blosbox.com/Insights/Case%20studies/custom-luxury-wine-accessories-neck-box-blosbox.jpg</image:loc>
       <image:title>Rood-zwart fluwelen halsdoos voor wijnaccessoires met contourgestanst textielschuim van Blosbox</image:title>
     </image:image>
@@ -3918,7 +3942,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/sq/insights.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/insights.html"/>
@@ -3935,6 +3959,10 @@
       <image:title>Punim artizanal i kutive të forta me karton gri dhe stampim ari në Blosbox</image:title>
     </image:image>
     <image:image>
+      <image:loc>https://www.blosbox.com/Other/Dental_aligner_boxes.webp</image:loc>
+      <image:title>Kuti organizuese e fortë për maskerina dentare nga Blosbox</image:title>
+    </image:image>
+    <image:image>
       <image:loc>https://www.blosbox.com/Insights/Case%20studies/custom-luxury-wine-accessories-neck-box-blosbox.jpg</image:loc>
       <image:title>Kuti me qafë në kadife të kuqe dhe të zezë për aksesorë vere me sfungjer të laminuar nga Blosbox</image:title>
     </image:image>
@@ -3949,7 +3977,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/mk/insights.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/insights.html"/>
@@ -3966,6 +3994,10 @@
       <image:title>Рачна изработка на луксузни тврди кутии со картон и златен топол печат во Blosbox</image:title>
     </image:image>
     <image:image>
+      <image:loc>https://www.blosbox.com/Other/Dental_aligner_boxes.webp</image:loc>
+      <image:title>Тврда организациска кутија за дентални фолии со прегради од Blosbox</image:title>
+    </image:image>
+    <image:image>
       <image:loc>https://www.blosbox.com/Insights/Case%20studies/custom-luxury-wine-accessories-neck-box-blosbox.jpg</image:loc>
       <image:title>Двобојна црвено-црна плишана кутија со врат за сет за вино со контурно сечен ламиниран сунѓер од Blosbox</image:title>
     </image:image>
@@ -3980,7 +4012,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/how-to-specify-custom-rigid-boxes-guide.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/how-to-specify-custom-rigid-boxes-guide.html"/>
@@ -3999,7 +4031,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/de/how-to-specify-custom-rigid-boxes-guide.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/how-to-specify-custom-rigid-boxes-guide.html"/>
@@ -4018,7 +4050,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/fr/how-to-specify-custom-rigid-boxes-guide.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/how-to-specify-custom-rigid-boxes-guide.html"/>
@@ -4037,7 +4069,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/it/how-to-specify-custom-rigid-boxes-guide.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/how-to-specify-custom-rigid-boxes-guide.html"/>
@@ -4056,7 +4088,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/sv/how-to-specify-custom-rigid-boxes-guide.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/how-to-specify-custom-rigid-boxes-guide.html"/>
@@ -4075,7 +4107,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/nl/how-to-specify-custom-rigid-boxes-guide.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/how-to-specify-custom-rigid-boxes-guide.html"/>
@@ -4094,7 +4126,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/sq/how-to-specify-custom-rigid-boxes-guide.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/how-to-specify-custom-rigid-boxes-guide.html"/>
@@ -4113,7 +4145,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/mk/how-to-specify-custom-rigid-boxes-guide.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/how-to-specify-custom-rigid-boxes-guide.html"/>
@@ -4131,8 +4163,160 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.blosbox.com/custom-dental-aligner-rigid-box-case-study.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/custom-dental-aligner-rigid-box-case-study.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.blosbox.com/de/custom-dental-aligner-rigid-box-case-study.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.blosbox.com/fr/custom-dental-aligner-rigid-box-case-study.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.blosbox.com/it/custom-dental-aligner-rigid-box-case-study.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.blosbox.com/sv/custom-dental-aligner-rigid-box-case-study.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.blosbox.com/nl/custom-dental-aligner-rigid-box-case-study.html"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://www.blosbox.com/sq/custom-dental-aligner-rigid-box-case-study.html"/>
+    <xhtml:link rel="alternate" hreflang="mk" href="https://www.blosbox.com/mk/custom-dental-aligner-rigid-box-case-study.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.blosbox.com/custom-dental-aligner-rigid-box-case-study.html"/>
+    <image:image>
+      <image:loc>https://www.blosbox.com/Other/Dental_aligner_boxes.webp</image:loc>
+      <image:title>Custom rigid dental aligner organizer box with multi-slot dividers by Blosbox</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.blosbox.com/de/custom-dental-aligner-rigid-box-case-study.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/custom-dental-aligner-rigid-box-case-study.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.blosbox.com/de/custom-dental-aligner-rigid-box-case-study.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.blosbox.com/fr/custom-dental-aligner-rigid-box-case-study.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.blosbox.com/it/custom-dental-aligner-rigid-box-case-study.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.blosbox.com/sv/custom-dental-aligner-rigid-box-case-study.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.blosbox.com/nl/custom-dental-aligner-rigid-box-case-study.html"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://www.blosbox.com/sq/custom-dental-aligner-rigid-box-case-study.html"/>
+    <xhtml:link rel="alternate" hreflang="mk" href="https://www.blosbox.com/mk/custom-dental-aligner-rigid-box-case-study.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.blosbox.com/custom-dental-aligner-rigid-box-case-study.html"/>
+    <image:image>
+      <image:loc>https://www.blosbox.com/Other/Dental_aligner_boxes.webp</image:loc>
+      <image:title>Starre Aligner-Aufbewahrungsbox mit Mehrkammereinlage von Blosbox</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.blosbox.com/fr/custom-dental-aligner-rigid-box-case-study.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/custom-dental-aligner-rigid-box-case-study.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.blosbox.com/de/custom-dental-aligner-rigid-box-case-study.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.blosbox.com/fr/custom-dental-aligner-rigid-box-case-study.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.blosbox.com/it/custom-dental-aligner-rigid-box-case-study.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.blosbox.com/sv/custom-dental-aligner-rigid-box-case-study.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.blosbox.com/nl/custom-dental-aligner-rigid-box-case-study.html"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://www.blosbox.com/sq/custom-dental-aligner-rigid-box-case-study.html"/>
+    <xhtml:link rel="alternate" hreflang="mk" href="https://www.blosbox.com/mk/custom-dental-aligner-rigid-box-case-study.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.blosbox.com/custom-dental-aligner-rigid-box-case-study.html"/>
+    <image:image>
+      <image:loc>https://www.blosbox.com/Other/Dental_aligner_boxes.webp</image:loc>
+      <image:title>Boîte rigide organisateur d&#x27;aligneurs dentaires multi-compartiments par Blosbox</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.blosbox.com/it/custom-dental-aligner-rigid-box-case-study.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/custom-dental-aligner-rigid-box-case-study.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.blosbox.com/de/custom-dental-aligner-rigid-box-case-study.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.blosbox.com/fr/custom-dental-aligner-rigid-box-case-study.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.blosbox.com/it/custom-dental-aligner-rigid-box-case-study.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.blosbox.com/sv/custom-dental-aligner-rigid-box-case-study.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.blosbox.com/nl/custom-dental-aligner-rigid-box-case-study.html"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://www.blosbox.com/sq/custom-dental-aligner-rigid-box-case-study.html"/>
+    <xhtml:link rel="alternate" hreflang="mk" href="https://www.blosbox.com/mk/custom-dental-aligner-rigid-box-case-study.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.blosbox.com/custom-dental-aligner-rigid-box-case-study.html"/>
+    <image:image>
+      <image:loc>https://www.blosbox.com/Other/Dental_aligner_boxes.webp</image:loc>
+      <image:title>Scatola rigida porta allineatori dentali multi-scomparto Blosbox</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.blosbox.com/sv/custom-dental-aligner-rigid-box-case-study.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/custom-dental-aligner-rigid-box-case-study.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.blosbox.com/de/custom-dental-aligner-rigid-box-case-study.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.blosbox.com/fr/custom-dental-aligner-rigid-box-case-study.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.blosbox.com/it/custom-dental-aligner-rigid-box-case-study.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.blosbox.com/sv/custom-dental-aligner-rigid-box-case-study.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.blosbox.com/nl/custom-dental-aligner-rigid-box-case-study.html"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://www.blosbox.com/sq/custom-dental-aligner-rigid-box-case-study.html"/>
+    <xhtml:link rel="alternate" hreflang="mk" href="https://www.blosbox.com/mk/custom-dental-aligner-rigid-box-case-study.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.blosbox.com/custom-dental-aligner-rigid-box-case-study.html"/>
+    <image:image>
+      <image:loc>https://www.blosbox.com/Other/Dental_aligner_boxes.webp</image:loc>
+      <image:title>Specialanpassad styv förvaringsask för tandskenor med flerfacksinlägg från Blosbox</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.blosbox.com/nl/custom-dental-aligner-rigid-box-case-study.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/custom-dental-aligner-rigid-box-case-study.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.blosbox.com/de/custom-dental-aligner-rigid-box-case-study.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.blosbox.com/fr/custom-dental-aligner-rigid-box-case-study.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.blosbox.com/it/custom-dental-aligner-rigid-box-case-study.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.blosbox.com/sv/custom-dental-aligner-rigid-box-case-study.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.blosbox.com/nl/custom-dental-aligner-rigid-box-case-study.html"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://www.blosbox.com/sq/custom-dental-aligner-rigid-box-case-study.html"/>
+    <xhtml:link rel="alternate" hreflang="mk" href="https://www.blosbox.com/mk/custom-dental-aligner-rigid-box-case-study.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.blosbox.com/custom-dental-aligner-rigid-box-case-study.html"/>
+    <image:image>
+      <image:loc>https://www.blosbox.com/Other/Dental_aligner_boxes.webp</image:loc>
+      <image:title>Rigide opbergdoos op maat voor dental aligners met vakverdeling van Blosbox</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.blosbox.com/sq/custom-dental-aligner-rigid-box-case-study.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/custom-dental-aligner-rigid-box-case-study.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.blosbox.com/de/custom-dental-aligner-rigid-box-case-study.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.blosbox.com/fr/custom-dental-aligner-rigid-box-case-study.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.blosbox.com/it/custom-dental-aligner-rigid-box-case-study.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.blosbox.com/sv/custom-dental-aligner-rigid-box-case-study.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.blosbox.com/nl/custom-dental-aligner-rigid-box-case-study.html"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://www.blosbox.com/sq/custom-dental-aligner-rigid-box-case-study.html"/>
+    <xhtml:link rel="alternate" hreflang="mk" href="https://www.blosbox.com/mk/custom-dental-aligner-rigid-box-case-study.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.blosbox.com/custom-dental-aligner-rigid-box-case-study.html"/>
+    <image:image>
+      <image:loc>https://www.blosbox.com/Other/Dental_aligner_boxes.webp</image:loc>
+      <image:title>Kuti organizuese e fortë për maskerina dentare nga Blosbox</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.blosbox.com/mk/custom-dental-aligner-rigid-box-case-study.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/custom-dental-aligner-rigid-box-case-study.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://www.blosbox.com/de/custom-dental-aligner-rigid-box-case-study.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.blosbox.com/fr/custom-dental-aligner-rigid-box-case-study.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://www.blosbox.com/it/custom-dental-aligner-rigid-box-case-study.html"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://www.blosbox.com/sv/custom-dental-aligner-rigid-box-case-study.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.blosbox.com/nl/custom-dental-aligner-rigid-box-case-study.html"/>
+    <xhtml:link rel="alternate" hreflang="sq" href="https://www.blosbox.com/sq/custom-dental-aligner-rigid-box-case-study.html"/>
+    <xhtml:link rel="alternate" hreflang="mk" href="https://www.blosbox.com/mk/custom-dental-aligner-rigid-box-case-study.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.blosbox.com/custom-dental-aligner-rigid-box-case-study.html"/>
+    <image:image>
+      <image:loc>https://www.blosbox.com/Other/Dental_aligner_boxes.webp</image:loc>
+      <image:title>Тврда организациска кутија за дентални фолии со прегради од Blosbox</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.blosbox.com/custom-luxury-wine-accessories-neck-box-case-study.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/custom-luxury-wine-accessories-neck-box-case-study.html"/>
@@ -4151,7 +4335,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/de/custom-luxury-wine-accessories-neck-box-case-study.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/custom-luxury-wine-accessories-neck-box-case-study.html"/>
@@ -4170,7 +4354,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/fr/custom-luxury-wine-accessories-neck-box-case-study.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/custom-luxury-wine-accessories-neck-box-case-study.html"/>
@@ -4189,7 +4373,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/it/custom-luxury-wine-accessories-neck-box-case-study.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/custom-luxury-wine-accessories-neck-box-case-study.html"/>
@@ -4208,7 +4392,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/sv/custom-luxury-wine-accessories-neck-box-case-study.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/custom-luxury-wine-accessories-neck-box-case-study.html"/>
@@ -4227,7 +4411,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/nl/custom-luxury-wine-accessories-neck-box-case-study.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/custom-luxury-wine-accessories-neck-box-case-study.html"/>
@@ -4246,7 +4430,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/sq/custom-luxury-wine-accessories-neck-box-case-study.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/custom-luxury-wine-accessories-neck-box-case-study.html"/>
@@ -4265,7 +4449,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/mk/custom-luxury-wine-accessories-neck-box-case-study.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/custom-luxury-wine-accessories-neck-box-case-study.html"/>
@@ -4284,7 +4468,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/custom-oversized-luxury-award-boxes-case-study.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/custom-oversized-luxury-award-boxes-case-study.html"/>
@@ -4311,7 +4495,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/de/custom-oversized-luxury-award-boxes-case-study.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/custom-oversized-luxury-award-boxes-case-study.html"/>
@@ -4338,7 +4522,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/fr/custom-oversized-luxury-award-boxes-case-study.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/custom-oversized-luxury-award-boxes-case-study.html"/>
@@ -4365,7 +4549,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/it/custom-oversized-luxury-award-boxes-case-study.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/custom-oversized-luxury-award-boxes-case-study.html"/>
@@ -4392,7 +4576,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/sv/custom-oversized-luxury-award-boxes-case-study.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/custom-oversized-luxury-award-boxes-case-study.html"/>
@@ -4419,7 +4603,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/nl/custom-oversized-luxury-award-boxes-case-study.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/custom-oversized-luxury-award-boxes-case-study.html"/>
@@ -4446,7 +4630,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/sq/custom-oversized-luxury-award-boxes-case-study.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/custom-oversized-luxury-award-boxes-case-study.html"/>
@@ -4473,7 +4657,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/mk/custom-oversized-luxury-award-boxes-case-study.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/custom-oversized-luxury-award-boxes-case-study.html"/>
@@ -4500,7 +4684,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/custom-proposal-diamond-ring-box.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/custom-proposal-diamond-ring-box.html"/>
@@ -4519,7 +4703,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/de/custom-proposal-diamond-ring-box.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/custom-proposal-diamond-ring-box.html"/>
@@ -4538,7 +4722,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/fr/custom-proposal-diamond-ring-box.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/custom-proposal-diamond-ring-box.html"/>
@@ -4557,7 +4741,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/it/custom-proposal-diamond-ring-box.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/custom-proposal-diamond-ring-box.html"/>
@@ -4576,7 +4760,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/sv/custom-proposal-diamond-ring-box.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/custom-proposal-diamond-ring-box.html"/>
@@ -4595,7 +4779,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/nl/custom-proposal-diamond-ring-box.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/custom-proposal-diamond-ring-box.html"/>
@@ -4614,7 +4798,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/sq/custom-proposal-diamond-ring-box.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/custom-proposal-diamond-ring-box.html"/>
@@ -4633,7 +4817,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/mk/custom-proposal-diamond-ring-box.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/custom-proposal-diamond-ring-box.html"/>
@@ -4652,7 +4836,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/other.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/other.html"/>
@@ -4687,7 +4871,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/de/other.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/other.html"/>
@@ -4722,7 +4906,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/fr/other.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/other.html"/>
@@ -4757,7 +4941,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/it/other.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/other.html"/>
@@ -4792,7 +4976,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/sv/other.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/other.html"/>
@@ -4827,7 +5011,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/nl/other.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/other.html"/>
@@ -4862,7 +5046,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/sq/other.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/other.html"/>
@@ -4897,7 +5081,7 @@
   </url>
   <url>
     <loc>https://www.blosbox.com/mk/other.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.blosbox.com/other.html"/>

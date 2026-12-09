@@ -391,6 +391,10 @@ def inject_breadcrumb_jsonld(html_content, lang, lang_dict, filename):
             'meta_title_how_to_specify_custom_rigid_boxes_guide',
             'How to Specify Custom Rigid Boxes'
         ),
+        'custom-dental-aligner-rigid-box-case-study.html': (
+            'meta_title_custom_dental_aligner_rigid_box_case_study',
+            'Custom Dental Aligner Rigid Box with Dividers'
+        ),
         'custom-luxury-wine-accessories-neck-box-case-study.html': (
             'meta_title_custom_luxury_wine_accessories_neck_box_case_study',
             'Custom Neck-Style Wine Accessories Rigid Box'

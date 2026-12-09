@@ -60,6 +60,7 @@ def generate_sitemap():
         ("cosmetics.html", "0.9"),
         ("insights.html", "0.85"),
         ("how-to-specify-custom-rigid-boxes-guide.html", "0.90"),
+        ("custom-dental-aligner-rigid-box-case-study.html", "0.90"),
         ("custom-luxury-wine-accessories-neck-box-case-study.html", "0.90"),
         ("custom-oversized-luxury-award-boxes-case-study.html", "0.90"),
         ("custom-proposal-diamond-ring-box.html", "0.90"),
