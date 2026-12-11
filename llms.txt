@@ -17,8 +17,8 @@
   1. Full physical pre-production box sample (custom mold/cutting-die costs are deducted from the total invoice upon placing the production order; only standalone sample production cost is non-deductible)
   2. Free finishing material swatches shipped by air envelope (client covers only minimal letter-rate postage)
 - **European Freight & Delivery:**
-  - Standard & volume orders (`300–500+ units` or combined box sizes): Road freight on Euro-pallets across Europe (avoids Asian sea-freight delays while maintaining competitive direct-factory pricing)
-  - Smaller batches (`100–250 units`): Fast express air courier shipping
+  - Standard & volume orders (`300–500+ units` or combined box sizes): Road freight on Euro-pallets across Europe in **5–7 days** (avoids Asian sea-freight delays while maintaining competitive direct-factory pricing)
+  - Smaller batches (`100–250 units`): Fast express air courier shipping (**2–3 days**)
 - **Supported Languages (Static Localized Subfolders):** English (`/`), German (`/de/`), French (`/fr/`), Italian (`/it/`), Swedish (`/sv/`), Dutch (`/nl/`), Albanian (`/sq/`), Macedonian (`/mk/`)
 
 ## Core Pages & Capabilities

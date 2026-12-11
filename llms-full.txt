@@ -67,8 +67,8 @@
   - Instant online B2B pricing configurator for standard Jewellery & Watch box formats (`1.2mm` greyboard on standard jewellery sizes; `2.5mm` on Proposal Ring Box `70×70/78 mm` and Watch Box), including Velvet/Textured/Pearl/Luxe wraps, custom foam inserts, and optional `€50` one-time logo stamping mold.
   - **Automatic Wholesale Volume Discounts:** `5% OFF` orders over `€500` | `10% OFF` orders over `€1,000` | `15% OFF` orders over `€5,000`.
 - **Shipping & Logistics:**
-  - **Euro-Pallet Road Freight:** Recommended for `300–500+ units` (or combining multiple box sizes onto one Euro-pallet) for the lowest shipping cost per box across Europe.
-  - **Express Air Courier:** Recommended for smaller urgent orders (`100–250 units`) where booking a truck pallet space is less economical.
+  - **Euro-Pallet Road Freight (5–7 Days Across Europe):** Recommended for `300–500+ units` (or combining multiple box sizes onto one Euro-pallet) for the lowest shipping cost per box across Europe.
+  - **Express Air Courier (2–3 Days):** Recommended for smaller urgent orders (`100–250 units`) where booking a truck pallet space is less economical.
 
 ---
 
