@@ -246,7 +246,7 @@ const translations = {
     nav_contact: "Contact Us",
     
     footer_contact_title: "Contact Us",
-    footer_rights: "© 2026 Blosbox Luxury Packaging. All rights reserved.",
+    footer_rights: "© 2026 Blosbox Luxury Packaging — Operated by Fajnart Multimedija DOOEL, Skopje. All rights reserved.",
     footer_motto_title: "Crafting the Unforgettable",
     footer_motto_subtitle: "Where Exceptional Materials Meet Masterful Design",
     
@@ -956,7 +956,7 @@ const translations = {
     nav_contact: "Contactez-nous",
     
     footer_contact_title: "Contactez-nous",
-    footer_rights: "© 2026 Blosbox Emballages de Luxe. Tous droits réservés.",
+    footer_rights: "© 2026 Blosbox Emballages de Luxe — Exploité par Fajnart Multimedija DOOEL, Skopje. Tous droits réservés.",
     footer_motto_title: "Créer l'Inoubliable",
     footer_motto_subtitle: "Quand les Matériaux d'Exception Rencontrent le Design de Maître",
     
@@ -1663,7 +1663,7 @@ const translations = {
     nav_contact: "Na Kontaktoni",
     
     footer_contact_title: "Na Kontaktoni",
-    footer_rights: "© 2026 Blosbox Paketim Luksoz. Të gjitha të drejtat e rezervuara.",
+    footer_rights: "© 2026 Blosbox Paketim Luksoz — Operuar nga Fajnart Multimedija DOOEL, Shkup. Të gjitha të drejtat e rezervuara.",
     footer_motto_title: "Duke Krijuar të Paharrueshmen",
     footer_motto_subtitle: "Ku Materialet e Jashtëzakonshme Takojnë Dizajnin Mjeshtëror",
     
@@ -2370,7 +2370,7 @@ const translations = {
     nav_contact: "Contattaci",
     
     footer_contact_title: "Contattaci",
-    footer_rights: "© 2026 Blosbox Imballaggi di Lusso. Tutti i diritti riservati.",
+    footer_rights: "© 2026 Blosbox Imballaggi di Lusso — Gestito da Fajnart Multimedija DOOEL, Skopje. Tutti i diritti riservati.",
     footer_motto_title: "Creare l'Indimenticabile",
     footer_motto_subtitle: "Dove Materiali Eccezionali Incontrano il Design d'Autore",
     
@@ -3077,7 +3077,7 @@ const translations = {
     nav_contact: "Kontakt",
     
     footer_contact_title: "Kontakt",
-    footer_rights: "© 2026 Blosbox Luxusverpackungen. Alle Rechte vorbehalten.",
+    footer_rights: "© 2026 Blosbox Luxusverpackungen — Betrieben von Fajnart Multimedija DOOEL, Skopje. Alle Rechte vorbehalten.",
     footer_motto_title: "Das Unvergessliche Gestalten",
     footer_motto_subtitle: "Wo Außergewöhnliche Materialien auf Meisterhaftes Design Treffen",
     
@@ -3784,7 +3784,7 @@ const translations = {
     nav_contact: "Contact",
     
     footer_contact_title: "Contact",
-    footer_rights: "© 2026 Blosbox Luxe Verpakkingen. Alle rechten voorbehouden.",
+    footer_rights: "© 2026 Blosbox Luxe Verpakkingen — Beheerd door Fajnart Multimedija DOOEL, Skopje. Alle rechten voorbehouden.",
     footer_motto_title: "Het Onvergetelijke Creëren",
     footer_motto_subtitle: "Waar Uitzonderlijke Materialen en Meesterlijk Ontwerp Samenkomen",
     
@@ -4491,7 +4491,7 @@ const translations = {
     nav_contact: "Kontakta Oss",
     
     footer_contact_title: "Kontakta Oss",
-    footer_rights: "© 2026 Blosbox Lyxförpackningar. Alla rättigheter förbehållna.",
+    footer_rights: "© 2026 Blosbox Lyxförpackningar — Drivs av Fajnart Multimedija DOOEL, Skopje. Alla rättigheter förbehållna.",
     footer_motto_title: "Att Skapa det Oförglömliga",
     footer_motto_subtitle: "Där Enastående Material Möter Mästerlig Design",
     
@@ -5199,7 +5199,7 @@ const translations = {
     nav_contact: "Контакт",
     
     footer_contact_title: "Контактирајте Не",
-    footer_rights: "© 2026 Blosbox Луксузна Амбалажа. Сите права се задржани.",
+    footer_rights: "© 2026 Blosbox Луксузна Амбалажа — Раководено од Фајнарт Мултимедија ДООЕЛ (Fajnart Multimedija DOOEL), Скопје. Сите права се задржани.",
     footer_motto_title: "Создавање на Незаборавното",
     footer_motto_subtitle: "Каде Врвните Материјали се Спојуваат со Мајсторскиот Дизајн",
     
