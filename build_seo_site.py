@@ -42,6 +42,7 @@ def add_asset_prefix(html_content):
     html_content = re.sub(r'href="Logo%20FAV%20Icon\.(png|webp)"', r'href="../Logo%20FAV%20Icon.webp"', html_content)
     html_content = re.sub(r'href="Logo FAV Icon\.(png|webp)"', r'href="../Logo%20FAV%20Icon.webp"', html_content)
     html_content = re.sub(r'src="Logo\.(png|webp)"', r'src="../Logo.webp"', html_content)
+    html_content = re.sub(r'src="blosbox-luxury-packaging-logo\.webp"', r'src="../blosbox-luxury-packaging-logo.webp"', html_content)
     html_content = re.sub(r'src="Logo%20FAV%20Icon\.(png|webp)"', r'src="../Logo%20FAV%20Icon.webp"', html_content)
     html_content = re.sub(r'src="Logo FAV Icon\.(png|webp)"', r'src="../Logo%20FAV%20Icon.webp"', html_content)
     html_content = re.sub(r'src="Son%20and%20Father\.(png|webp)"', r'src="../Son%20and%20Father.webp"', html_content)

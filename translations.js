@@ -247,8 +247,8 @@ const translations = {
     
     footer_contact_title: "Contact Us",
     footer_rights: "© 2026 Blosbox Luxury Packaging — Operated by Fajnart Multimedija DOOEL, Skopje. All rights reserved.",
-    footer_motto_title: "Crafting the Unforgettable",
-    footer_motto_subtitle: "Where Exceptional Materials Meet Masterful Design",
+    footer_motto_title: "Direct European Rigid Box Factory — MOQ From 100 Pieces",
+    footer_motto_subtitle: "1.2mm–3.0mm Recyclable Greyboard · 5–7 Day EU Road Freight · 2–3 Day Express Air",
     
     catalog_btn: "Catalog",
     request_quote_btn: "Request a Quote",
@@ -258,7 +258,7 @@ const translations = {
     hero_seo_h1: "Custom Luxury Rigid Boxes & Cardboard Packaging Manufacturer in Europe",
     hero_title: "From Vision to Tangible Elegance",
     hero_promo: "Request Custom Samples<br>Approve Your Box Before Production",
-    hero_intro_text: "At <strong>Blosbox</strong>, we specialize in the art of presentation. We design and manufacture premium <a href=\"custom.html\" class=\"hero-inline-link\">rigid luxury boxes</a> and gift boxes tailored to your brand's unique identity. From <a href=\"bespoke.html\" class=\"hero-inline-link\">custom fabric-laminated foam inserts</a> to <a href=\"customization.html\" class=\"hero-inline-link\">premium exterior wraps</a>, our bespoke solutions elevate the unboxing experience for every client.",
+    hero_intro_text: "<strong>Blosbox</strong> is a direct B2B manufacturer of <a href=\"custom.html\" class=\"hero-inline-link\">custom luxury rigid boxes</a> in Skopje, Europe—combining 80% automated production and 1,000,000+ boxes delivered with <strong>direct factory pricing from 100 pieces</strong> and <strong>5–7 day European road delivery</strong> (2–3 day air). We craft 1.2mm–3.0mm recyclable greyboard boxes with plastic-free European paper wraps, recyclable cardboard trays, and <a href=\"bespoke.html\" class=\"hero-inline-link\">custom fabric-laminated foam inserts</a>.",
     hero_cat1_title: "<a href=\"jewellery.html\" class=\"hero-cat-link\">Jewellery</a> & <a href=\"watches.html\" class=\"hero-cat-link\">Timepieces</a>: ",
     hero_cat1_text: "Exquisite <a href=\"jewellery.html\" class=\"hero-inline-link\">jewellery packaging</a>, <a href=\"jewellery.html\" class=\"hero-inline-link\">custom jewellery boxes</a>, and premium <a href=\"watches.html\" class=\"hero-inline-link\">watch packaging</a> designed for absolute security and stunning display.",
     hero_cat2_title: "<a href=\"cosmetics.html\" class=\"hero-cat-link\">Cosmetics & Fragrance</a>: ",
@@ -957,8 +957,8 @@ const translations = {
     
     footer_contact_title: "Contactez-nous",
     footer_rights: "© 2026 Blosbox Emballages de Luxe — Exploité par Fajnart Multimedija DOOEL, Skopje. Tous droits réservés.",
-    footer_motto_title: "Créer l'Inoubliable",
-    footer_motto_subtitle: "Quand les Matériaux d'Exception Rencontrent le Design de Maître",
+    footer_motto_title: "Fabricant Européen Direct de Coffrets Rigides — Dès 100 Pièces",
+    footer_motto_subtitle: "Carton Gris Recyclable 1,2–3,0 mm · 5–7 Jours Route Europe · 2–3 Jours Aérien",
     
     catalog_btn: "Catalogue",
     request_quote_btn: "Demander un Devis",
@@ -967,7 +967,7 @@ const translations = {
     
     hero_title: "De la Vision à l'Élégance Tangible",
     hero_promo: "Demandez des Échantillons sur Mesure<br>Validez Votre Coffret Avant Production",
-    hero_intro_text: "Chez <strong>Blosbox</strong>, nous sommes spécialisés dans l'art de la présentation. Nous concevons et fabriquons des <a href=\"custom.html\" class=\"hero-inline-link\">coffrets rigides de luxe</a> et des emballages cadeaux haut de gamme adaptés à l'identité unique de votre marque. Des <a href=\"bespoke.html\" class=\"hero-inline-link\">calages en mousse recouverts de tissu</a> aux <a href=\"customization.html\" class=\"hero-inline-link\">habillages extérieurs de prestige</a>, nos solutions sur mesure subliment l'expérience d'ouverture.",
+    hero_intro_text: "<strong>Blosbox</strong> est un fabricant B2B direct de <a href=\"custom.html\" class=\"hero-inline-link\">coffrets rigides de luxe sur mesure</a> à Skopje, en Europe : production automatisée à 80 %, plus de 1 000 000 de boîtes livrées, <strong>tarifs directs usine dès 100 pièces</strong> et <strong>livraison routière en 5 à 7 jours en Europe</strong> (2–3 jours par avion). Carton gris recyclable (1,2–3,0 mm), papiers européens sans plastique et <a href=\"bespoke.html\" class=\"hero-inline-link\">calages sur mesure</a>.",
     hero_cat1_title: "<a href=\"jewellery.html\" class=\"hero-cat-link\">Joaillerie</a> & <a href=\"watches.html\" class=\"hero-cat-link\">Horlogerie</a> : ",
     hero_cat1_text: "<a href=\"jewellery.html\" class=\"hero-inline-link\">Écrins à bijoux d'exception</a>, <a href=\"jewellery.html\" class=\"hero-inline-link\">boîtes à bijoux personnalisées</a> et <a href=\"watches.html\" class=\"hero-inline-link\">emballages pour montres de luxe</a> garantissant sécurité et présentation remarquable.",
     hero_cat2_title: "<a href=\"cosmetics.html\" class=\"hero-cat-link\">Cosmétiques & Parfums</a> : ",
@@ -1664,8 +1664,8 @@ const translations = {
     
     footer_contact_title: "Na Kontaktoni",
     footer_rights: "© 2026 Blosbox Paketim Luksoz — Operuar nga Fajnart Multimedija DOOEL, Shkup. Të gjitha të drejtat e rezervuara.",
-    footer_motto_title: "Duke Krijuar të Paharrueshmen",
-    footer_motto_subtitle: "Ku Materialet e Jashtëzakonshme Takojnë Dizajnin Mjeshtëror",
+    footer_motto_title: "Fabrikë Direkte Evropiane e Kutive të Forta — Nga 100 Copë",
+    footer_motto_subtitle: "Karton i Riciklueshëm 1.2–3.0 mm · 5–7 Ditë Transport Rrugor · 2–3 Ditë Ajror",
     
     catalog_btn: "Katalogu",
     request_quote_btn: "Kërko një Ofertë",
@@ -1674,7 +1674,7 @@ const translations = {
     
     hero_title: "Nga Vizioni te Eleganca e Prekshme",
     hero_promo: "Kërkoni Mostra me Porosi<br>Miratoni Kutinë Tuaj Para Prodhimit",
-    hero_intro_text: "Në <strong>Blosbox</strong>, ne jemi të specializuar në artin e prezantimit. Ne projektojmë dhe prodhojmë <a href=\"custom.html\" class=\"hero-inline-link\">kuti të forta luksoze premium</a> dhe kuti dhuratash të përshtatura me identitetin e markës suaj. Nga <a href=\"bespoke.html\" class=\"hero-inline-link\">insertet me sfungjer të veshura me pëlhurë</a> e deri te <a href=\"customization.html\" class=\"hero-inline-link\">mbështjelljet e jashtme premium</a>, zgjidhjet tona me porosi lartësojnë përvojën e hapjes për çdo klient.",
+    hero_intro_text: "<strong>Blosbox</strong> është prodhues direkt B2B i <a href=\"custom.html\" class=\"hero-inline-link\">kutive të forta luksoze me porosi</a> në Shkup, Evropë — me 80% prodhim të automatizuar, mbi 1,000,000 kuti të dorëzuara, <strong>çmime direkte fabrike nga 100 copë</strong> dhe <strong>dërgesë rrugore 5–7 ditë në Evropë</strong> (2–3 ditë ajrore). Karton i riciklueshëm (1.2–3.0 mm), letra pa plastikë dhe <a href=\"bespoke.html\" class=\"hero-inline-link\">mbushje me porosi</a>.",
     hero_cat1_title: "<a href=\"jewellery.html\" class=\"hero-cat-link\">Bizhuteri</a> & <a href=\"watches.html\" class=\"hero-cat-link\">Orë</a>: ",
     hero_cat1_text: "<a href=\"jewellery.html\" class=\"hero-inline-link\">Paketime ekskluzive për bizhuteri</a>, <a href=\"jewellery.html\" class=\"hero-inline-link\">kuti me porosi për bizhuteri</a> dhe <a href=\"watches.html\" class=\"hero-inline-link\">paketime premium për orë</a> të dizajnuara për siguri maksimale dhe prezantim mahnitës.",
     hero_cat2_title: "<a href=\"cosmetics.html\" class=\"hero-cat-link\">Kozmetikë & Parfume</a>: ",
@@ -2371,8 +2371,8 @@ const translations = {
     
     footer_contact_title: "Contattaci",
     footer_rights: "© 2026 Blosbox Imballaggi di Lusso — Gestito da Fajnart Multimedija DOOEL, Skopje. Tutti i diritti riservati.",
-    footer_motto_title: "Creare l'Indimenticabile",
-    footer_motto_subtitle: "Dove Materiali Eccezionali Incontrano il Design d'Autore",
+    footer_motto_title: "Fabbrica Europea Diretta di Scatole Rigide — Da 100 Pezzi",
+    footer_motto_subtitle: "Cartone Riciclabile 1,2–3,0 mm · 5–7 Giorni Su Gomma UE · 2–3 Giorni Aereo Espresso",
     
     catalog_btn: "Catalogo",
     request_quote_btn: "Richiedi un Preventivo",
@@ -2381,7 +2381,7 @@ const translations = {
     
     hero_title: "Dalla Visione all'Eleganza Tangibile",
     hero_promo: "Richiedi Campioni su Misura<br>Approva la Tua Scatola Prima della Produzione",
-    hero_intro_text: "In <strong>Blosbox</strong> siamo specializzati nell'arte della presentazione. Progettiamo e produciamo <a href=\"custom.html\" class=\"hero-inline-link\">scatole rigide di lusso</a> e scatole regalo su misura per l'identità unica del tuo brand. Dagli <a href=\"bespoke.html\" class=\"hero-inline-link\">inserti in spugna rivestiti in tessuto</a> ai <a href=\"customization.html\" class=\"hero-inline-link\">rivestimenti esterni di pregio</a>, le nostre soluzioni personalizzate elevano l'esperienza di unboxing.",
+    hero_intro_text: "<strong>Blosbox</strong> è un produttore B2B diretto di <a href=\"custom.html\" class=\"hero-inline-link\">scatole rigide di lusso su misura</a> a Skopje, in Europa: produzione automatizzata all'80%, oltre 1.000.000 di scatole consegnate, <strong>prezzi diretti di fabbrica da 100 pezzi</strong> e <strong>consegna su gomma in 5–7 giorni in Europa</strong> (2–3 giorni via aerea). Cartone riciclabile (1,2–3,0 mm), carte senza plastica e <a href=\"bespoke.html\" class=\"hero-inline-link\">interni su misura</a>.",
     hero_cat1_title: "<a href=\"jewellery.html\" class=\"hero-cat-link\">Gioielleria</a> & <a href=\"watches.html\" class=\"hero-cat-link\">Orologeria</a>: ",
     hero_cat1_text: "<a href=\"jewellery.html\" class=\"hero-inline-link\">Packaging esclusivo per gioielli</a>, <a href=\"jewellery.html\" class=\"hero-inline-link\">astucci personalizzati</a> e <a href=\"watches.html\" class=\"hero-inline-link\">scatole per orologi di lusso</a> progettati per la massima sicurezza ed eleganza.",
     hero_cat2_title: "<a href=\"cosmetics.html\" class=\"hero-cat-link\">Cosmetici & Profumi</a>: ",
@@ -3078,8 +3078,8 @@ const translations = {
     
     footer_contact_title: "Kontakt",
     footer_rights: "© 2026 Blosbox Luxusverpackungen — Betrieben von Fajnart Multimedija DOOEL, Skopje. Alle Rechte vorbehalten.",
-    footer_motto_title: "Das Unvergessliche Gestalten",
-    footer_motto_subtitle: "Wo Außergewöhnliche Materialien auf Meisterhaftes Design Treffen",
+    footer_motto_title: "Direkte Europäische Boxenmanufaktur — Ab 100 Stück",
+    footer_motto_subtitle: "1,2–3,0 mm Recycelbarer Graukarton · 5–7 Tage EU-LKW · 2–3 Tage Express-Luftfracht",
     
     catalog_btn: "Katalog",
     request_quote_btn: "Angebot Anfordern",
@@ -3088,7 +3088,7 @@ const translations = {
     
     hero_title: "Von der Vision zur Fühlbaren Eleganz",
     hero_promo: "Individuelle Muster Anfordern<br>Prüfen Sie Ihre Box vor der Serienproduktion",
-    hero_intro_text: "Bei <strong>Blosbox</strong> sind wir auf die Kunst der Präsentation spezialisiert. Wir entwickeln und fertigen hochwertige <a href=\"custom.html\" class=\"hero-inline-link\">Luxus-Hartkartonagen (Rigid Boxes)</a> und Geschenkboxen, maßgeschneidert für Ihre Markenidentität. Von <a href=\"bespoke.html\" class=\"hero-inline-link\">stoffkaschierten Schaumstoffeinlagen</a> bis zu <a href=\"customization.html\" class=\"hero-inline-link\">edlen Überzugspapieren</a> veredeln unsere Lösungen jedes Unboxing-Erlebnis.",
+    hero_intro_text: "<strong>Blosbox</strong> ist ein direkter B2B-Hersteller für <a href=\"custom.html\" class=\"hero-inline-link\">maßgeschneiderte Luxus-Hartkartonagen</a> in Skopje, Europa – mit 80 % automatisierter Fertigung, über 1.000.000 gelieferten Boxen, <strong>Direktpreisen ab Werk ab 100 Stück</strong> und <strong>5–7 Tagen LKW-Lieferung europaweit</strong> (2–3 Tage Luftfracht). Gefertigt aus recycelbarem Graukarton (1,2–3,0 mm), plastikfreien Papieren und <a href=\"bespoke.html\" class=\"hero-inline-link\">maßgefertigten Inlays</a>.",
     hero_cat1_title: "<a href=\"jewellery.html\" class=\"hero-cat-link\">Schmuck</a> & <a href=\"watches.html\" class=\"hero-cat-link\">Uhren</a>: ",
     hero_cat1_text: "Exklusive <a href=\"jewellery.html\" class=\"hero-inline-link\">Schmuckverpackungen</a>, <a href=\"jewellery.html\" class=\"hero-inline-link\">maßgefertigte Schmucketuis</a> und erstklassige <a href=\"watches.html\" class=\"hero-inline-link\">Uhrenboxen</a> für höchste Sicherheit und brillante Präsentation.",
     hero_cat2_title: "<a href=\"cosmetics.html\" class=\"hero-cat-link\">Kosmetik & Düfte</a>: ",
@@ -3785,8 +3785,8 @@ const translations = {
     
     footer_contact_title: "Contact",
     footer_rights: "© 2026 Blosbox Luxe Verpakkingen — Beheerd door Fajnart Multimedija DOOEL, Skopje. Alle rechten voorbehouden.",
-    footer_motto_title: "Het Onvergetelijke Creëren",
-    footer_motto_subtitle: "Waar Uitzonderlijke Materialen en Meesterlijk Ontwerp Samenkomen",
+    footer_motto_title: "Directe Europese Fabrikant van Luxe Dozen — Vanaf 100 Stuks",
+    footer_motto_subtitle: "1,2–3,0 mm Recyclebaar Grijsbord · 5–7 Dagen EU-Wegtransport · 2–3 Dagen Luchtvracht",
     
     catalog_btn: "Catalogus",
     request_quote_btn: "Offerte Aanvragen",
@@ -3795,7 +3795,7 @@ const translations = {
     
     hero_title: "Van Visie naar Tastbare Elegantie",
     hero_promo: "Vraag Samples op Maat Aan<br>Keur Uw Doos Goed Vóór Productie",
-    hero_intro_text: "Bij <strong>Blosbox</strong> zijn we gespecialiseerd in de kunst van het presenteren. Wij ontwerpen en produceren hoogwaardige <a href=\"custom.html\" class=\"hero-inline-link\">luxe harde dozen (rigid boxes)</a> en geschenkdozen op maat voor uw merk. Van <a href=\"bespoke.html\" class=\"hero-inline-link\">met stof gelamineerde schuiminserts</a> tot <a href=\"customization.html\" class=\"hero-inline-link\">exclusieve buitenbekleding</a>, onze oplossingen tillen de uitpakervaring naar een hoger niveau.",
+    hero_intro_text: "<strong>Blosbox</strong> is een directe B2B-fabrikant van <a href=\"custom.html\" class=\"hero-inline-link\">luxe hardkarton dozen op maat</a> in Skopje, Europa — met 80% geautomatiseerde productie, 1.000.000+ geleverde dozen, <strong>directe fabrieksprijzen vanaf 100 stuks</strong> en <strong>5–7 dagen wegtransport in Europa</strong> (2–3 dagen luchtvracht). Recyclebaar grijsbord (1,2–3,0 mm), plasticvrij papier en <a href=\"bespoke.html\" class=\"hero-inline-link\">maatwerk interieurs</a>.",
     hero_cat1_title: "<a href=\"jewellery.html\" class=\"hero-cat-link\">Sieraden</a> & <a href=\"watches.html\" class=\"hero-cat-link\">Horloges</a>: ",
     hero_cat1_text: "Exclusieve <a href=\"jewellery.html\" class=\"hero-inline-link\">sieradenverpakkingen</a>, <a href=\"jewellery.html\" class=\"hero-inline-link\">op maat gemaakte sieradendozen</a> en premium <a href=\"watches.html\" class=\"hero-inline-link\">horlogedozen</a> ontworpen voor optimale veiligheid en presentatie.",
     hero_cat2_title: "<a href=\"cosmetics.html\" class=\"hero-cat-link\">Cosmetica & Parfums</a>: ",
@@ -4492,8 +4492,8 @@ const translations = {
     
     footer_contact_title: "Kontakta Oss",
     footer_rights: "© 2026 Blosbox Lyxförpackningar — Drivs av Fajnart Multimedija DOOEL, Skopje. Alla rättigheter förbehållna.",
-    footer_motto_title: "Att Skapa det Oförglömliga",
-    footer_motto_subtitle: "Där Enastående Material Möter Mästerlig Design",
+    footer_motto_title: "Direkt Europeisk Asktillverkare — Från 100 Stycken",
+    footer_motto_subtitle: "1,2–3,0 mm Återvinningsbar Hårdpapp · 5–7 Dagar EU-Lastbil · 2–3 Dagar Expressflyg",
     
     catalog_btn: "Katalog",
     request_quote_btn: "Begär en Offert",
@@ -4502,7 +4502,7 @@ const translations = {
     
     hero_title: "Från Vision till Påtaglig Elegans",
     hero_promo: "Beställ Skräddarsydda Prover<br>Godkänn Din Ask Före Produktion",
-    hero_intro_text: "På <strong>Blosbox</strong> specialiserar vi oss på konsten att presentera produkter. Vi designar och tillverkar förstklassiga <a href=\"custom.html\" class=\"hero-inline-link\">styva lyxaskar (rigid boxes)</a> och presentkartonger skräddarsydda efter ditt varumärkes unika identitet. Från <a href=\"bespoke.html\" class=\"hero-inline-link\">tygklädd skuminredning</a> till <a href=\"customization.html\" class=\"hero-inline-link\">exklusiva yttre omslag</a> höjer våra lösningar uppackningsupplevelsen.",
+    hero_intro_text: "<strong>Blosbox</strong> är en direkt B2B-tillverkare av <a href=\"custom.html\" class=\"hero-inline-link\">skräddarsydda lyxaskar</a> i Skopje, Europa – med 80 % automatiserad produktion, över 1 000 000 levererade askar, <strong>direkt fabrikspris från 100 stycken</strong> och <strong>5–7 dagars lastbilsfrakt i Europa</strong> (2–3 dagar flyg). Återvinningsbar hårdpapp (1,2–3,0 mm), plastfria papper och <a href=\"bespoke.html\" class=\"hero-inline-link\">måttanpassade inlägg</a>.",
     hero_cat1_title: "<a href=\"jewellery.html\" class=\"hero-cat-link\">Smycken</a> & <a href=\"watches.html\" class=\"hero-cat-link\">Klockor</a>: ",
     hero_cat1_text: "Exklusiva <a href=\"jewellery.html\" class=\"hero-inline-link\">smyckesförpackningar</a>, <a href=\"jewellery.html\" class=\"hero-inline-link\">skräddarsydda smyckesaskar</a> och förstklassiga <a href=\"watches.html\" class=\"hero-inline-link\">klockaskar</a> designade för maximal säkerhet och presentation.",
     hero_cat2_title: "<a href=\"cosmetics.html\" class=\"hero-cat-link\">Kosmetika & Parfym</a>: ",
@@ -5200,8 +5200,8 @@ const translations = {
     
     footer_contact_title: "Контактирајте Не",
     footer_rights: "© 2026 Blosbox Луксузна Амбалажа — Раководено од Фајнарт Мултимедија ДООЕЛ (Fajnart Multimedija DOOEL), Скопје. Сите права се задржани.",
-    footer_motto_title: "Создавање на Незаборавното",
-    footer_motto_subtitle: "Каде Врвните Материјали се Спојуваат со Мајсторскиот Дизајн",
+    footer_motto_title: "Директна Европска Фабрика за Тврди Кутии — Од 100 Парчиња",
+    footer_motto_subtitle: "1,2–3,0 mm Рециклирачки Картон · 5–7 Дена Друмски Транспорт · 2–3 Дена Авионски",
     
     catalog_btn: "Каталог",
     request_quote_btn: "Побарај Понуда",
@@ -5210,7 +5210,7 @@ const translations = {
     
     hero_title: "Од Визија до Опиплива Елеганција",
     hero_promo: "Побарајте Примероци по Мерка<br>Одобрете ја Вашата Кутија Пред Производство",
-    hero_intro_text: "Во <strong>Blosbox</strong>, ние сме специјализирани за уметноста на презентацијата. Дизајнираме и произведуваме премиум <a href=\"custom.html\" class=\"hero-inline-link\">луксузни тврди кутии (rigid boxes)</a> и подарок кутии прилагодени на уникатниот идентитет на вашиот бренд. Од <a href=\"bespoke.html\" class=\"hero-inline-link\">влошки од сунѓер обложени со ткаенина</a> до <a href=\"customization.html\" class=\"hero-inline-link\">премиум надворешни обвивки</a>, нашите решенија го издигнуваат искуството при отворање.",
+    hero_intro_text: "<strong>Blosbox</strong> е директен B2B производител на <a href=\"custom.html\" class=\"hero-inline-link\">луксузни тврди кутии по нарачка</a> во Скопје, Европа — со 80% автоматизирано производство, над 1.000.000 испорачани кутии, <strong>директни фабрички цени од 100 парчиња</strong> и <strong>достава низ Европа за 5–7 дена</strong> (2–3 дена авионски). Рециклирачки картон (1,2–3,0 mm), хартија без пластика и <a href=\"bespoke.html\" class=\"hero-inline-link\">влошки по мерка</a>.",
     hero_cat1_title: "<a href=\"jewellery.html\" class=\"hero-cat-link\">Накит</a> & <a href=\"watches.html\" class=\"hero-cat-link\">Часовници</a>: ",
     hero_cat1_text: "Ексклузивни <a href=\"jewellery.html\" class=\"hero-inline-link\">кутии за накит</a> и премиум <a href=\"watches.html\" class=\"hero-inline-link\">пакувања за часовници</a> дизајнирани за максимална безбедност и впечатлив приказ.",
     hero_cat2_title: "<a href=\"cosmetics.html\" class=\"hero-cat-link\">Козметика & Парфеми</a>: ",
